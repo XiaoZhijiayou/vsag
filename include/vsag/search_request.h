@@ -32,6 +32,19 @@ namespace vsag {
 using SearchDistanceBatchFunc =
     std::function<void(const int64_t* ids, uint64_t count, float* distances)>;
 
+/**
+ * @brief Replaces only the final candidate scoring stage of single-query KNN.
+ *
+ * The callback receives external labels after traversal and writes lower-is-better
+ * scores. The index applies the result threshold and top-k after the callback.
+ * Keep the external data and label mapping stable for the duration of the search.
+ */
+struct SearchRerank {
+    SearchDistanceBatchFunc score;
+    int64_t candidate_count{0};
+    uint64_t batch_size{128};
+};
+
 enum class SearchMode {
     KNN_SEARCH = 1,
     RANGE_SEARCH = 2,
@@ -243,6 +256,9 @@ public:
      *          over parsing attribute_filter_str_. Appended to preserve aggregate initialization.
      */
     ExprPtr expression_{nullptr};
+
+    /// Optional external final scorer. Supported by HGraph and Pyramid.
+    SearchRerank rerank_{};
 };
 
 }  // namespace vsag

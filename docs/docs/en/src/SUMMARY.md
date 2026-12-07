@@ -85,6 +85,7 @@
 
 - [Best Practices](resources/best_practices.md)
 - [Disk-Based Index Best Practices](resources/disk_index.md)
+- [CoNSESDK Final Reranking](resources/conse-sdk.md)
 - [Metric Semantics](resources/metric_semantics.md)
 - [Optimizer (Tune)](advanced/optimizer.md)
 - [Benchmarks](resources/performance.md)

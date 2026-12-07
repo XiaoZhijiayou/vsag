@@ -40,6 +40,7 @@
 #include "storage/empty_index_binary_set.h"
 #include "storage/serialization.h"
 #include "storage/tlv_section.h"
+#include "utils/float_utils.h"
 #include "utils/slow_task_timer.h"
 #include "utils/util_functions.h"
 #include "vsag/allocator.h"
@@ -1212,6 +1213,38 @@ InnerIndexInterface::pack_knn_result(DistHeapPtr& heap, Allocator* allocator) co
         heap->Pop();
     }
     return std::move(dataset_results);
+}
+
+void
+InnerIndexInterface::apply_external_rerank(const DistHeapPtr& result,
+                                           const SearchRerank& rerank,
+                                           Allocator* allocator) const {
+    while (result->Size() > rerank.candidate_count) {
+        result->Pop();
+    }
+    Vector<InnerIdType> ids(allocator);
+    Vector<int64_t> labels(allocator);
+    ids.reserve(result->Size());
+    labels.reserve(result->Size());
+    {
+        std::shared_lock lock(label_lookup_mutex_);
+        while (not result->Empty()) {
+            const auto id = result->Top().second;
+            ids.push_back(id);
+            labels.push_back(label_table_->GetLabelById(id));
+            result->Pop();
+        }
+    }
+    Vector<float> scores(ids.size(), std::numeric_limits<float>::quiet_NaN(), allocator);
+    for (uint64_t offset = 0; offset < ids.size();) {
+        const auto count = std::min<uint64_t>(rerank.batch_size, ids.size() - offset);
+        rerank.score(labels.data() + offset, count, scores.data() + offset);
+        offset += count;
+    }
+    for (uint64_t i = 0; i < ids.size(); ++i) {
+        CHECK_ARGUMENT(IsFiniteFloatBits(scores[i]), "external rerank must return finite scores");
+        result->Push(scores[i], ids[i]);
+    }
 }
 
 void

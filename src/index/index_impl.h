@@ -582,6 +582,27 @@ public:
         }
         const auto& effective_request = normalized_request ? normalized_request.value() : request;
 
+        if (effective_request.rerank_.score) {
+            const auto type = this->inner_index_->GetIndexType();
+            if (type != IndexType::HGRAPH && type != IndexType::PYRAMID) {
+                return tl::unexpected(Error(ErrorType::UNSUPPORTED_INDEX_OPERATION,
+                                            "external rerank requires HGraph or Pyramid"));
+            }
+            if (effective_request.query_ == nullptr ||
+                effective_request.query_->GetNumElements() != 1 ||
+                effective_request.mode_ != SearchMode::KNN_SEARCH || effective_request.topk_ <= 0 ||
+                effective_request.rerank_.candidate_count < effective_request.topk_ ||
+                effective_request.rerank_.batch_size == 0 ||
+                effective_request.distance_batch_func_ ||
+                effective_request.enable_iterator_search_ ||
+                !effective_request.expected_labels_.empty()) {
+                return tl::unexpected(
+                    Error(ErrorType::INVALID_ARGUMENT,
+                          "external rerank requires single-query KNN, candidate_count >= topk, "
+                          "a positive batch size, and no traversal scorer, iterator or reasoning"));
+            }
+        }
+
         // Validate bucket_ids_ structural constraints before empty-index early return
         if (not effective_request.bucket_ids_.empty()) {
             if (effective_request.query_ == nullptr) {

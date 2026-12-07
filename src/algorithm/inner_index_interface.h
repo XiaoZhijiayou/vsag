@@ -701,6 +701,11 @@ protected:
     void
     validate_range_args(const DatasetPtr& query, float radius, int64_t limited_size) const;
 
+    void
+    apply_external_rerank(const DistHeapPtr& result,
+                          const SearchRerank& rerank,
+                          Allocator* allocator) const;
+
     static void
     filter_search_result_by_threshold(DistHeapPtr& result,
                                       const std::optional<float>& threshold,

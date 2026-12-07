@@ -705,6 +705,7 @@ HGraph::SearchWithRequest(const SearchRequest& request) const {
     bool is_range = (request.mode_ == SearchMode::RANGE_SEARCH);
     auto k = request.topk_;
     const bool use_custom_distance = request.distance_batch_func_ != nullptr;
+    const bool external_rerank = static_cast<bool>(request.rerank_.score);
 
     if (use_custom_distance) {
         CHECK_ARGUMENT(request.distance_batch_size_ > 0,
@@ -740,7 +741,11 @@ HGraph::SearchWithRequest(const SearchRequest& request) const {
 
     auto params = HGraphSearchParameters::FromJson(request.params_str_);
     ctx.rabitq_error_rate = params.rabitq_error_rate;
-    ctx.enable_rabitq_reorder = params.enable_reorder;
+    ctx.enable_rabitq_reorder = params.enable_reorder && !external_rerank;
+    if (external_rerank) {
+        CHECK_ARGUMENT(!(this->use_conjugate_graph_ && params.use_conjugate_graph_search),
+                       "external rerank does not support conjugate graph enhancement");
+    }
 
     if (use_custom_distance) {
         CHECK_ARGUMENT(params.parallel_search_thread_count == 1,
@@ -883,17 +888,22 @@ HGraph::SearchWithRequest(const SearchRequest& request) const {
 
     // ---- KNN search: multi-query batch path (PR #1685) ----
 
+    const auto candidate_k =
+        external_rerank ? std::min(request.rerank_.candidate_count, element_count) : k;
+
     // Build a shared base search_param; per-query fields (ep) are set inside the loop.
     InnerSearchParam base_search_param;
     base_search_param.is_inner_id_allowed = ft;
-    base_search_param.distance_threshold = request.threshold_;
-    base_search_param.ef = std::max(params.ef_search, k);
+    base_search_param.distance_threshold = external_rerank ? std::nullopt : request.threshold_;
+    base_search_param.ef = std::max(params.ef_search, candidate_k);
     if (this->use_conjugate_graph_ and params.use_conjugate_graph_search) {
         base_search_param.ef = std::max(base_search_param.ef, static_cast<uint64_t>(LOOK_AT_K));
     }
     base_search_param.topk = static_cast<int64_t>(base_search_param.ef);
-    base_search_param.rerank_topk = k;
-    if (params.topk_factor > 1.0F) {
+    base_search_param.rerank_topk = candidate_k;
+    if (external_rerank) {
+        base_search_param.topk = candidate_k;
+    } else if (params.topk_factor > 1.0F) {
         base_search_param.topk =
             std::min(base_search_param.topk,
                      static_cast<int64_t>(static_cast<float>(k) * params.topk_factor));
@@ -902,9 +912,10 @@ HGraph::SearchWithRequest(const SearchRequest& request) const {
         base_search_param.topk = std::max(base_search_param.topk, LOOK_AT_K);
     }
     base_search_param.consider_duplicate = this->support_duplicate_;
-    base_search_param.enable_reorder = use_custom_distance ? false : params.enable_reorder;
+    base_search_param.enable_reorder =
+        !use_custom_distance && !external_rerank && params.enable_reorder;
     base_search_param.enable_rabitq_one_bit_search =
-        use_custom_distance ? false : params.rabitq_one_bit_search;
+        !use_custom_distance && !external_rerank && params.rabitq_one_bit_search;
     base_search_param.skip_ratio = params.skip_ratio;
     base_search_param.skip_strategy_type = params.skip_strategy_type;
     base_search_param.distance_batch_func = request.distance_batch_func_;
@@ -1004,8 +1015,7 @@ HGraph::SearchWithRequest(const SearchRequest& request) const {
     ep_search_param.topk = 1;
     ep_search_param.ef = 1;
     ep_search_param.is_inner_id_allowed = nullptr;
-    ep_search_param.enable_rabitq_one_bit_search =
-        use_custom_distance ? false : params.rabitq_one_bit_search;
+    ep_search_param.enable_rabitq_one_bit_search = base_search_param.enable_rabitq_one_bit_search;
     ep_search_param.distance_batch_func = request.distance_batch_func_;
     ep_search_param.distance_batch_size = request.distance_batch_size_;
 
@@ -1032,7 +1042,8 @@ HGraph::SearchWithRequest(const SearchRequest& request) const {
     // leave them disagreeing about which count the companion was published for. A stale
     // snapshot is still safe -- the searcher re-checks the companion against the flatten
     // count -- it just cannot make the three reads diverge.
-    const uint64_t hybrid_total_count = params.use_hybrid_traversal ? this->total_count_.load() : 0;
+    const uint64_t hybrid_total_count =
+        !external_rerank && params.use_hybrid_traversal ? this->total_count_.load() : 0;
     if (hybrid_total_count > 0) {
         hybrid_seed_ids = this->collect_hybrid_seeds(request,
                                                      ft,
@@ -1105,7 +1116,7 @@ HGraph::SearchWithRequest(const SearchRequest& request) const {
             search_param.executors.empty() and search_param.ep != INVALID_ENTRY_POINT and
             this->mci_parameters_.enabled and this->mci_cliques_ != nullptr and
             this->mci_cliques_->HasCliqueIndex(hybrid_total_count);
-        if (not use_custom_distance) {
+        if (not use_custom_distance && !external_rerank) {
             if (params.brute_force_threshold > 0.0F &&
                 mci_result.valid_ratio <= params.brute_force_threshold) {
                 search_result = this->brute_force_search<InnerSearchMode::KNN_SEARCH>(
@@ -1268,6 +1279,9 @@ HGraph::SearchWithRequest(const SearchRequest& request) const {
         // MCI pins its deletion state during traversal; fallback results need this recheck.
         if (mci_result.route != "mci") {
             filter_deleted_candidates(search_result, this->label_table_, ctx.alloc);
+        }
+        if (external_rerank) {
+            this->apply_external_rerank(search_result, request.rerank_, ctx.alloc);
         }
         DistanceRecordVector finite_records(ctx.alloc);
         finite_records.reserve(search_result->Size());

@@ -994,6 +994,7 @@ Pyramid::SearchWithRequest(const SearchRequest& request) const {
     CHECK_ARGUMENT(query->GetFloat32Vectors() != nullptr, "query vectors is required");
 
     const bool is_knn = request.mode_ == SearchMode::KNN_SEARCH;
+    const bool external_rerank = static_cast<bool>(request.rerank_.score);
     if (is_knn) {
         this->validate_knn_args(query, request.topk_);
     } else {
@@ -1010,8 +1011,16 @@ Pyramid::SearchWithRequest(const SearchRequest& request) const {
     const auto request_filter = create_request_filter(request);
     InnerSearchParam search_param;
     if (is_knn) {
-        search_param = this->create_knn_search_param(
-            parsed_param, request.topk_, request_filter, request.threshold_);
+        const auto candidates = external_rerank ? request.rerank_.candidate_count : request.topk_;
+        search_param =
+            this->create_knn_search_param(parsed_param,
+                                          candidates,
+                                          request_filter,
+                                          external_rerank ? std::nullopt : request.threshold_);
+        if (external_rerank) {
+            search_param.enable_reorder = false;
+            search_param.enable_rabitq_one_bit_search = false;
+        }
     } else {
         CHECK_ARGUMENT(parsed_param.hierarchy_op == PyramidSearchParameters::HierarchyOp::SINGLE,
                        "multi-hierarchy search (union/intersection) is not yet implemented");
@@ -1118,7 +1127,8 @@ Pyramid::SearchWithRequest(const SearchRequest& request) const {
                           reorder_candidate_limit,
                           ctx,
                           hierarchy_name,
-                          collect_rabitq_lower_bounds ? &rabitq_lower_bound_candidates : nullptr);
+                          collect_rabitq_lower_bounds ? &rabitq_lower_bound_candidates : nullptr,
+                          external_rerank ? &request.rerank_ : nullptr);
     if (is_knn) {
         result = FilterDatasetByThreshold(result, request.threshold_, ctx.alloc, request.topk_);
     } else {
@@ -1156,7 +1166,8 @@ Pyramid::search_impl(const DatasetPtr& query,
                      std::optional<int64_t> reorder_candidate_limit,
                      QueryContext& ctx,
                      const std::string& hierarchy_name,
-                     const DistanceRecordVector* rabitq_lower_bound_candidates) const {
+                     const DistanceRecordVector* rabitq_lower_bound_candidates,
+                     const SearchRerank* external_rerank) const {
     auto h_iter = hierarchies_.find(hierarchy_name);
     CHECK_ARGUMENT(h_iter != hierarchies_.end(),
                    fmt::format("unknown hierarchy name: '{}'", hierarchy_name));
@@ -1209,7 +1220,9 @@ Pyramid::search_impl(const DatasetPtr& query,
         h.root->Search(search_func, vl, search_result, search_param.ef, ctx.reasoning_ctx);
     }
 
-    if (use_reorder_) {
+    if (external_rerank != nullptr) {
+        this->apply_external_rerank(search_result, *external_rerank, ctx.alloc);
+    } else if (use_reorder_) {
         if (reorder_candidate_limit.has_value()) {
             while (search_result->Size() > reorder_candidate_limit.value()) {
                 search_result->Pop();
