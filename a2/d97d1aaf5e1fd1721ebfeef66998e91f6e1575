@@ -1,0 +1,24 @@
+include/vsag/conse_sdk.h
+  s_82a65133521172::t_fc9a2f6234a6cb 72-81
+src/conse/conse_sdk.cpp
+  s_82a65133521172::t_fc9a2f6234a6cb 21,38-52,60-65,139-144,154,176-185,194-195,211-217,221-224
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a2d97d1aaf5e1fd1721ebfeef66998e91f6e1575",
+  "prompts": {},
+  "sessions": {
+    "s_82a65133521172": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24e45-36e7-7921-b83e-729d78d56783",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "明轲 <lzh533563@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_fc9a2f6234a6cb": 183
+  }
+}
