@@ -18,6 +18,7 @@
 
 #include <cstdio>
 #include <limits>
+#include <mutex>
 #include <stdexcept>
 #include <utility>
 #include <vector>
@@ -34,6 +35,21 @@ check_status(int status, const char* operation) {
     }
 }
 
+struct QueryStatistics {
+    QueryStatistics() : id(conse_get_search_query_id()) {
+        if (id <= 0) {
+            throw std::runtime_error("conse_get_search_query_id failed: " + std::to_string(id));
+        }
+    }
+
+    ~QueryStatistics() {
+        conse_hnsw_search_end(id);
+    }
+
+    const int id;
+    std::mutex batch_mutex;
+};
+
 }  // namespace
 
 struct ConseSdk::Impl {
@@ -41,7 +57,12 @@ struct ConseSdk::Impl {
     bool initialized = false;
 
     void
-    Score(float* query, uint64_t* ids, uint32_t count, ConseMetric metric, float* distances) const;
+    Score(float* query,
+          uint64_t* ids,
+          uint32_t count,
+          ConseMetric metric,
+          float* distances,
+          int statistics_query_id = 0) const;
 };
 
 ConseSdk::ConseSdk() : impl_(std::make_shared<Impl>()) {
@@ -115,8 +136,12 @@ ConseSdk::Upload(const float* vectors, uint64_t rows) {
 }
 
 void
-ConseSdk::Impl::Score(
-    float* query, uint64_t* ids, uint32_t count, ConseMetric metric, float* distances) const {
+ConseSdk::Impl::Score(float* query,
+                      uint64_t* ids,
+                      uint32_t count,
+                      ConseMetric metric,
+                      float* distances,
+                      int statistics_query_id) const {
     if (!db || !query || !ids || !distances || count == 0 || count > kMaxDistanceBatch) {
         throw std::invalid_argument("invalid CoNSE distance request");
     }
@@ -126,6 +151,7 @@ ConseSdk::Impl::Score(
     args.ids_list = ids;
     args.ids_size = count;
     args.result_list = distances;
+    args.hnsw_query_id = statistics_query_id;
     args.distance_type = metric == ConseMetric::SquaredL2 ? EUCLIDEAN : INNER_PRODUCT;
     check_status(database_context_cal(db, &args), "database_context_cal");
     if (metric == ConseMetric::InnerProduct) {
@@ -147,6 +173,16 @@ ConseSdk::MakeRerank(const DatasetPtr& query,
                      ConseMetric metric,
                      int64_t candidates,
                      uint64_t batch_size) const {
+    return MakeRerank(query, std::move(ids), metric, candidates, batch_size, nullptr);
+}
+
+SearchRerank
+ConseSdk::MakeRerank(const DatasetPtr& query,
+                     std::shared_ptr<const IdMap> ids,
+                     ConseMetric metric,
+                     int64_t candidates,
+                     uint64_t batch_size,
+                     int* statistics_query_id) const {
     if (!impl_->db || !query || !ids || !query->GetFloat32Vectors() ||
         query->GetNumElements() != 1 || query->GetDim() != impl_->db->vecdim || candidates <= 0 ||
         batch_size == 0 || batch_size > kMaxDistanceBatch) {
@@ -155,7 +191,8 @@ ConseSdk::MakeRerank(const DatasetPtr& query,
     const auto* values = query->GetFloat32Vectors();
     std::vector<float> query_buffer(values, values + query->GetDim());
     std::weak_ptr<Impl> sdk = impl_;
-    return {[sdk, ids = std::move(ids), metric, query_buffer = std::move(query_buffer)](
+    auto statistics = statistics_query_id ? std::make_shared<QueryStatistics>() : nullptr;
+    SearchRerank rerank{[sdk, ids = std::move(ids), metric, query_buffer = std::move(query_buffer), statistics](
                 const int64_t* labels, uint64_t count, float* distances) mutable {
                 const auto session = sdk.lock();
                 if (!session) {
@@ -171,10 +208,20 @@ ConseSdk::MakeRerank(const DatasetPtr& query,
                     }
                     disk_ids.push_back(found->second);
                 }
-                session->Score(query_buffer.data(), disk_ids.data(), count, metric, distances);
+                if (statistics) {
+                    std::lock_guard lock(statistics->batch_mutex);
+                    session->Score(query_buffer.data(), disk_ids.data(), count, metric, distances,
+                                   statistics->id);
+                } else {
+                    session->Score(query_buffer.data(), disk_ids.data(), count, metric, distances);
+                }
             },
             candidates,
             batch_size};
+    if (statistics) {
+        *statistics_query_id = statistics->id;
+    }
+    return rerank;
 }
 
 void

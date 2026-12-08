@@ -69,6 +69,16 @@ public:
                int64_t candidates,
                uint64_t batch_size) const;
 
+    /// Also collect SDK query statistics and return the ID through statistics_query_id.
+    /// Create one scorer per search and release all its copies before closing the SDK.
+    SearchRerank
+    MakeRerank(const DatasetPtr& query,
+               std::shared_ptr<const IdMap> ids,
+               ConseMetric metric,
+               int64_t candidates,
+               uint64_t batch_size,
+               int* statistics_query_id) const;
+
     void
     DeleteDatabase();
 
