@@ -1,0 +1,49 @@
+CMakeLists.txt
+  s_82a65133521172::t_5e948985769249 84-88
+docs/docs/en/src/SUMMARY.md
+  s_82a65133521172::t_ca6662f2d2f92c 88
+docs/docs/en/src/resources/conse-sdk.md
+  s_82a65133521172::t_550e556ee610d1 1-29
+docs/docs/zh/src/SUMMARY.md
+  s_82a65133521172::t_4734da66866d56 88
+docs/docs/zh/src/resources/conse-sdk.md
+  s_82a65133521172::t_537842d9b7ac9d 1-29
+include/vsag/conse_sdk.h
+  s_82a65133521172::t_4331af6da9d8d8 1-83
+include/vsag/search_request.h
+  s_82a65133521172::t_e7e678edd49da5 35-47,259-261
+src/algorithm/hgraph/hgraph_search.cpp
+  s_82a65133521172::t_128bf4302100d0 708,744-748,891-893,897-898,903-906,915-916,918,1018,1045-1046,1119,1283-1285
+src/algorithm/inner_index_interface.cpp
+  s_82a65133521172::t_ab29a7610c8998 43,1218-1249
+src/algorithm/inner_index_interface.h
+  s_82a65133521172::t_d37f05b47f41e7 704-708
+src/algorithm/pyramid/pyramid.cpp
+  s_82a65133521172::t_0eb08ca8471142 997,1014-1023,1130-1131,1169-1170,1223-1225
+src/algorithm/pyramid/pyramid.h
+  s_82a65133521172::t_04dcd669ede127 394-395
+src/conse/CMakeLists.txt
+  s_82a65133521172::t_a55f24b96db46b 1-19
+src/conse/conse_sdk.cpp
+  s_82a65133521172::t_20e7f27e272b1d 1-199
+src/index/index_impl.h
+  s_82a65133521172::t_77c995fdf49c90 585-605
+tests/test_external_rerank.cpp
+  s_82a65133521172::t_e3d16f5e714388 1-94
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1925c9d2244e0004ba35f181270d088da71cbb2f",
+  "prompts": {},
+  "sessions": {
+    "s_82a65133521172": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24e45-36e7-7921-b83e-729d78d56783",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "明轲 <lzh533563@antgroup.com>"
+    }
+  }
+}

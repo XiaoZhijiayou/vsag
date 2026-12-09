@@ -1,0 +1,53 @@
+tools/conse_benchmark/summarize.py
+  s_82a65133521172::t_8d7cfdcf1f06eb 1-85
+tools/conse_benchmark/test_tools.py
+  s_82a65133521172::t_abfaa46ed8859f 1-91
+tools/conse_benchmark/run_vecbase.sh
+  s_82a65133521172::t_4133de143be253 1-9,11,15-23
+  s_82a65133521172::t_be67cdad2095ec 10,12-14
+tools/conse_benchmark/prepare_vecbase.py
+  s_82a65133521172::t_a2cd00f3f53a50 1-20,22-63,65-66,73-128
+  s_82a65133521172::t_863f7f3ef92d70 21,64,67-72
+tools/conse_benchmark/export_hdf5.py
+  s_82a65133521172::t_87b982975ab624 25-26,29,58-59,84-90
+  s_82a65133521172::t_4fc34e980787d6 1-24,27-28,30-57,60-83,91-96
+tools/conse_benchmark/CMakeLists.txt
+  s_82a65133521172::t_4fc34e980787d6 1-26
+tools/conse_benchmark/scoring_benchmark.cpp
+  s_82a65133521172::t_87b982975ab624 15,170,204,207,217,308,312,314,465-466
+  s_82a65133521172::t_3feb0d60d349c1 1-5,7-14,16-144,147-169,171-183,187-188,191-203,205-206,208-216,218-307,309-311,313,315-443,447-464,467-495
+  s_82a65133521172::t_1200f4fa102667 6,145-146,184-186,189-190,444-446
+tools/conse_benchmark/run_docker.sh
+  s_82a65133521172::t_a2cd00f3f53a50 1-50
+tools/conse_benchmark/README.md
+  s_82a65133521172::t_863f7f3ef92d70 42
+  s_82a65133521172::t_d7073f543a8a18 1-41,43-63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "8a60183e7420dd4a8cd380b0666ea7e91b7bb016",
+  "prompts": {},
+  "sessions": {
+    "s_82a65133521172": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24e45-36e7-7921-b83e-729d78d56783",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "明轲 <lzh533563@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1200f4fa102667": 33,
+    "t_3feb0d60d349c1": 33,
+    "t_4133de143be253": 33,
+    "t_4fc34e980787d6": 32,
+    "t_863f7f3ef92d70": 33,
+    "t_87b982975ab624": 33,
+    "t_8d7cfdcf1f06eb": 33,
+    "t_a2cd00f3f53a50": 33,
+    "t_abfaa46ed8859f": 33,
+    "t_d7073f543a8a18": 33
+  }
+}
