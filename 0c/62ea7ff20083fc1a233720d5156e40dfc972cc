@@ -1,0 +1,1323 @@
+.github/ISSUE_TEMPLATE/ISSUE_GUIDE.md
+  s_7bcc5739648af0::t_c06ba4b2dd3b50 77-89
+.github/ISSUE_TEMPLATE/config.yml
+  s_7bcc5739648af0::t_a2c7ba56ba11ea 6-8
+.github/actions/asan-build-and-test-build-asan-aarch64/action.yml
+  s_7bcc5739648af0::t_8b7a7d10c672b5 6-8,10,13-15,23,33
+.github/actions/asan-build-and-test-build-asan-macos-arm64/action.yml
+  s_7bcc5739648af0::t_88f156767013ef 3-6,22-23,37,44-49
+.github/actions/asan-build-and-test-build-asan-x86/action.yml
+  s_7bcc5739648af0::t_5cd773be7924c7 6-8,10,14-20,30
+.github/actions/asan-build-and-test-clean-up/action.yml
+  s_7bcc5739648af0::t_f1df1c04c31989 10,18,26
+.github/actions/asan-build-and-test-test-asan-aarch64/action.yml
+  s_7bcc5739648af0::t_044c45afb5ce51 15,42
+.github/actions/asan-build-and-test-test-asan-macos-arm64/action.yml
+  s_7bcc5739648af0::t_1f0c04299ab00d 21-22,40-45,48
+.github/actions/asan-build-and-test-test-asan-x86/action.yml
+  s_7bcc5739648af0::t_c6705f6c19b9b5 15,29
+.github/actions/asan-build-and-test-test-example-aarch64/action.yml
+  s_7bcc5739648af0::t_d8bf91b94a8227 22,47
+.github/actions/asan-build-and-test-test-example-x86/action.yml
+  s_7bcc5739648af0::t_c99483a795b3f8 10
+.github/actions/asan-with-simd-option-build-asan-simd/action.yml
+  s_7bcc5739648af0::t_74ad2662e1c42f 6,10-24,26,29-31,33,38-44,49
+.github/actions/asan-with-simd-option-clean-up/action.yml
+  s_7bcc5739648af0::t_f43817533d16f7 15
+.github/actions/asan-with-simd-option-test-asan-simd/action.yml
+  s_7bcc5739648af0::t_c2f3ef51d71a56 19
+.github/actions/check-lite/action.yml
+  s_7bcc5739648af0::t_2ba0f4402077f9 90
+.github/actions/coverage-changes/action.yml
+  s_7bcc5739648af0::t_fb146668f10c41 10
+.github/actions/coverage-coverage/action.yml
+  s_7bcc5739648af0::t_4c212558e79736 19,34,36,61,71
+.github/actions/daily-execution-window/action.yml
+  s_7bcc5739648af0::t_91e854e303c6f5 1,10
+.github/actions/daily-job-report/action.yml
+  s_7bcc5739648af0::t_580b2632524fcd 1-17
+.github/actions/lint-clang-tidy-check/action.yml
+  s_7bcc5739648af0::t_6f96fe943d7f78 21
+.github/actions/prepare-fetchcontent/action.yml
+  s_7bcc5739648af0::t_6ab0480cc98cd2 19,28,37,46,55,64,74,84,94,104,114
+.github/actions/python-build-and-test-build-python-wheel-aarch64/action.yml
+  s_7bcc5739648af0::t_390f707296f38a 1-2,6,8-9
+.github/actions/python-build-and-test-build-python-wheel-x86/action.yml
+  s_7bcc5739648af0::t_352e21808cfa6f 1-2,6,8-9
+.github/actions/python-build-and-test-clean-up/action.yml
+  s_7bcc5739648af0::t_2f8f0e1cb36656 10,18
+.github/actions/python-build-and-test-test-python-aarch64/action.yml
+  s_7bcc5739648af0::t_deaa34d8aeb1f5 1-9,13,15-18
+.github/actions/python-build-and-test-test-python-x86/action.yml
+  s_7bcc5739648af0::t_38190b45ef6d09 1-9,13,15-18
+.github/actions/python-wheel-build-macos/action.yml
+  s_7bcc5739648af0::t_dc8cfef94e099a 1-87
+.github/actions/python-wheel-build/action.yml
+  s_7bcc5739648af0::t_bde2776583edae 1-130
+.github/actions/python-wheel-test/action.yml
+  s_7bcc5739648af0::t_762250414cf9fe 1-61
+.github/actions/setup-hosted-compiler-cache/action.yml
+  s_7bcc5739648af0::t_9c24511f090207 1-61
+.github/actions/setup-macos-asan-cache/action.yml
+  s_7bcc5739648af0::t_9745b41e49555b 1-37
+.github/actions/toolchain-compatibility-installed-client/action.yml
+  s_7bcc5739648af0::t_3d56800d54f3a1 18,35,54
+.github/actions/toolchain-compatibility-source-baseline/action.yml
+  s_7bcc5739648af0::t_9c28058c42af20 15-18,22,25-29,35,42,45,49-53,55,64
+.github/actions/tsan-build-and-test-build-tsan/action.yml
+  s_7bcc5739648af0::t_2a2dd704633629 6-8,10,14-20,25
+.github/actions/tsan-build-and-test-changes/action.yml
+  s_7bcc5739648af0::t_bd3920769610c2 10
+.github/actions/tsan-build-and-test-test-tsan/action.yml
+  s_7bcc5739648af0::t_aeaa127bf96ad1 10
+.github/agent-prompts/create-issue.md
+  s_7bcc5739648af0::t_1c47f2c2ba4e66 85-88
+.github/ci-approval.json
+  s_7bcc5739648af0::t_a948a019966ee2 1-16
+.github/ci-routing.json
+  s_7bcc5739648af0::t_25722265a5e29c 3-7
+.github/maintainers.json
+  s_7bcc5739648af0::t_72e479e7119ab4 2-11
+.github/pull_request_template.md
+  s_7bcc5739648af0::t_2e662b4e8be434 9-15
+.github/workflows/main-ci.yml
+  s_7bcc5739648af0::t_cf8176539ccb13 18,30,47,64,97,123,135,158,178,194,197-198,227,257,282,307,330,347,369,377,387,404,423,425-426,444,447,459,478,492,543,564,578,600,621,635,661,679,712,730,781,840,861,880
+.github/workflows/maintenance.yml
+  s_7bcc5739648af0::t_09f2453342b775 22,32,38,114,117
+.github/workflows/manual-checks.yml
+  s_7bcc5739648af0::t_d18bfbe7109212 23,26,46,60,77,89,107,123,134,138
+.github/workflows/nightly-ci.yml
+  s_7bcc5739648af0::t_7d2bb0efa9dacb 1,21-22,24-25,29-30,36,42,45-46,48,68-69,73-74,77,82,88,96-102,119,122-124,126-128,144-150,154,162-169,186,189-191,193-195,204-215,219,227-234,265,268-269,278,289,297,299,307-314,340,343-344,353,364,372,374,382-389,410,413-414,429-442,446,454-461,487,490-491,500,512,514,522-529,543,551,554,564,568-570,572-574,586-592,596,604-611,614,628-630,639,655,657,665-672,675,690-692,702-708,720-722,732-739,742,770-772,782,784,791-797,822-824,834,836,844-851,854,875-877,885,887,894-900,924-926,937,939,947-954,966-968,978-985,988,998-1000,1010-1016,1019-1022,1029-1030,1034,1036-1039,1044,1048-1052,1054,1056,1062-1069,1072-1076,1083-1084,1088,1090-1093,1098,1102-1106,1108-1175,1177-1211,1216-1222,1232,1237-1244,1261,1264-1265,1278-1331,1340,1343-1350,1353,1357,1374,1378-1379,1389,1391,1398-1404,1435,1438-1439,1447,1449,1457-1481,1483,1486-1508,1510-1517,1519-1525,1527,1530-1535,1537-1552,1554-1555,1557-1560,1562,1564-1574,1578-1582,1588,1591,1595,1599-1616,1618,1627-1630,1637-1638,1649-1736
+.github/workflows/nightly-performance.yml
+  s_7bcc5739648af0::t_0b78dd13d09a31 1-334
+.github/workflows/pr-ci-community.yml
+  s_7bcc5739648af0::t_27cb15f31ea958 21-26,37-42,48,50-249,276,294-348,356,365,376,397,418,432,439,450-465,496,507,512,523,532,537-538,540-541,556,560,572,575-584,586,609,613,623,627,648,652,703,713,729,733,735-736,740,742-747,749-752,754-756,758,766,778,823,843,850-877,911,957,976
+.github/workflows/pr-ci-emergency.yml
+  s_7bcc5739648af0::t_d927a973f7cc8b 1-263
+.github/workflows/pr-ci-team.yml
+  s_7bcc5739648af0::t_3debbf517152bb 1-2,14-22,32,46,49,71-72,88,110,121-478,481-488,509-513,622-627,646,651,668,700,713,723-727,742-744,751,877,887,900-903,951,959,969-970,988,995,1001,1007,1055,1063,1072
+.github/workflows/pr-ci.yml
+  s_7bcc5739648af0::t_ea545d5170f6a9 6-8,10-14,16-17,22-24,27-1170,1172-1173,1179,1182,1189,1194,1227,1237-1251,1272,1283-1284,1288,1291-1369,1372-1373,1375-1384,1387,1391-1393,1398,1401,1403-1407,1409,1415-1417,1420-1421,1424-1426,1434,1440-1641,1644-1645,1649,1651,1655-1662,1664,1667-1668,1671-1672,1682-1710,1721-1736,1743-2181
+.github/workflows/pr-issue-link.yml
+  s_7bcc5739648af0::t_d45cf364802f10 27
+.github/workflows/pyvsag-testpypi.yml
+  s_7bcc5739648af0::t_0cf3740e84d647 3,7,28,31-33,36-37,39-41,43-44,47,49,54-75,80,88-105,112-140,142-145,147,149-151,153-180,182-185,187-192,194-200,203,205-211,218-252
+.github/workflows/release.yml
+  s_7bcc5739648af0::t_46622a19310af8 6-7,10-11,13,21-22,24-25,29,35-37,42,46-47,49-50,52-57,59-82,84-85,87-424,427-430,432-436,439-442,444-781,783-1077,1090-1091,1093,1095,1097,1099,1102-1109,1111-1117,1119-1124,1126-1136,1140-1192,1194-1259,1261-1266,1268-1270,1273-1286,1288,1290-1298,1303-1315,1324,1342-1520,1522-1534,1536-1537,1548,1557,1559-1560,1565,1576,1580,1589,1591-1606,1617,1619,1621-1722,1725-1727,1729-1754,1756-1763,1765-2126,2128-2144,2147-2149,2151-2270,2272-2297,2307,2312-2315,2317-2318,2320-2321,2323-2332,2334-2335,2358
+.github/workflows/update-ci-image.yml
+  s_7bcc5739648af0::t_dac4cf1e6f9e5e 49,66,72,101,107
+AGENTS.md
+  s_7bcc5739648af0::t_89d2d5bed3272c 55-60
+CONTRIBUTING.md
+  s_7bcc5739648af0::t_0c9ea0c3256009 51-86,201-202
+DEVELOPMENT.md
+  s_7bcc5739648af0::t_c3baa1a4f00ba2 27,29,32,100
+README.md
+  s_7bcc5739648af0::t_29032ac9658dd8 17-18,40,42-51,77,82-83,90-94,104,107,189,223,240-241,331-332,334,340,374,387-391,442-450,509-515,530-531,539-545,553-559,574-575,618-619,635-636,638,642-643,645,662-663,706-707,715-721,750-751,767-768,770
+cmake/DarwinDep.cmake
+  s_7bcc5739648af0::t_1b598d609221ca 22-23,26-27,40-52,71
+cmake/VSAGMacOSOpenMP.cmake
+  s_7bcc5739648af0::t_3c1b5c2badc361 1-109
+cmake/VSAGPythonBindings.cmake
+  s_7bcc5739648af0::t_fc7e275b583147 23-30,41
+docs/agents/build-and-test.md
+  s_7bcc5739648af0::t_3bba47ff5c030b 49
+docs/agents/ci-routing.md
+  s_7bcc5739648af0::t_87784592e8babf 39,44,51-52,67-79,151,201,209-213,218-253,256-259,261-269,290-293,303-304,346,350-351,353-355,365,392-395,468,476-480,484-489,509-527,530-531,539,541-639,745-851
+docs/agents/coding-standards.md
+  s_7bcc5739648af0::t_dd040d07f72722 55-56
+docs/agents/contribution-workflow.md
+  s_7bcc5739648af0::t_4809a35322655a 10,15,114-116,129-133
+docs/agents/daily-regression.md
+  s_7bcc5739648af0::t_7d4bf947965d47 1,3-18,22,24,58-106,112,119-124,130-142,160-163,165-180,187-219,251-308,319-323,328-419
+docs/agents/filing-issues.md
+  s_7bcc5739648af0::t_3e367e29c9668c 8,13,50-54
+docs/blog/en/src/2025-07-16-rabitq-intro/cover.svg
+  s_7bcc5739648af0::t_d62ca08e91cb6c 1-15
+docs/blog/en/src/2025-07-16-rabitq-intro/rabitq_intro_en.md
+  s_7bcc5739648af0::t_cd83c6ae994a20 1-243
+docs/blog/en/src/2026-07-13-sindi-intro/cover.svg
+  s_7bcc5739648af0::t_a603dc9d6e13a6 1-74
+docs/blog/en/src/2026-07-13-sindi-intro/index_build_compare.svg
+  s_7bcc5739648af0::t_61bfdbbeb0fe66 1-57
+docs/blog/en/src/2026-07-13-sindi-intro/pruning_strategy.svg
+  s_7bcc5739648af0::t_eb3d42b0ad330b 1-165
+docs/blog/en/src/2026-07-13-sindi-intro/quantization_layout.svg
+  s_7bcc5739648af0::t_48e7595a821b0b 1-147
+docs/blog/en/src/2026-07-13-sindi-intro/sindi_intro_en.md
+  s_7bcc5739648af0::t_1f60745965b2cb 1-260
+docs/blog/en/src/2026-07-13-sindi-intro/sparse_dense_vector.svg
+  s_7bcc5739648af0::t_05333218a1f40d 1-87
+docs/blog/en/src/2026-07-13-sindi-intro/term_based.svg
+  s_7bcc5739648af0::t_28d60edf4d3633 1-242
+docs/blog/en/src/2026-07-13-sindi-intro/window_batch_layout.svg
+  s_7bcc5739648af0::t_2053f49d9b58dc 1-205
+docs/blog/en/src/README.md
+  s_7bcc5739648af0::t_fb17297d33b6ac 3
+docs/blog/en/src/SUMMARY.md
+  s_7bcc5739648af0::t_9fb2934ab36081 4-8
+docs/blog/zh/src/2025-07-16-rabitq-intro/cover.svg
+  s_7bcc5739648af0::t_9915c5fe3c1629 1-15
+docs/blog/zh/src/2025-07-16-rabitq-intro/rabitq_intro_zh.md
+  s_7bcc5739648af0::t_897acf1b8f44cb 178,181,184,191,227,231,263
+docs/blog/zh/src/2026-07-13-sindi-intro/cover.svg
+  s_7bcc5739648af0::t_efa53b7340f428 1-74
+docs/blog/zh/src/2026-07-13-sindi-intro/pruning_strategy.svg
+  s_7bcc5739648af0::t_e6addf2e858994 127,136,147,152-153
+docs/blog/zh/src/2026-07-13-sindi-intro/sindi_intro_zh.md
+  s_7bcc5739648af0::t_0c3b3265a93ad7 164,230,248,254-257
+docs/docs/en/src/SUMMARY.md
+  s_7bcc5739648af0::t_50d2d5812362a7 27
+docs/docs/en/src/advanced/attribute_filter.md
+  s_7bcc5739648af0::t_24f71e89664154 37,164-166,175
+docs/docs/en/src/advanced/build_cache.md
+  s_7bcc5739648af0::t_5463d53a79e0c2 77-85,139-191
+docs/docs/en/src/advanced/calc_distance_by_id.md
+  s_7bcc5739648af0::t_98db197398bbd7 88-92,100-107,110-111,113-119,123-135,156-159,205-206,243-247
+docs/docs/en/src/advanced/hgraph_mci_companion.md
+  s_7bcc5739648af0::t_0b29945fe35d03 13-16,57,80-82,96,101,236-237,270-273,324,393-394,396,403-404,406,413-481,486,512-521,532,538-541,595,631,675-677
+docs/docs/en/src/advanced/introspection.md
+  s_7bcc5739648af0::t_1f08b1565ccb29 56-58
+docs/docs/en/src/advanced/iterator_search.md
+  s_7bcc5739648af0::t_cdc3509a005f2d 99-127
+docs/docs/en/src/advanced/search_reasoning.md
+  s_7bcc5739648af0::t_6c6ec305ca8259 81,107-110
+docs/docs/en/src/api/dataset.md
+  s_7bcc5739648af0::t_f6e1938d4b535c 56
+docs/docs/en/src/api/index_class.md
+  s_7bcc5739648af0::t_cfd189a99cd19d 223-226,233-242
+docs/docs/en/src/development/building.md
+  s_7bcc5739648af0::t_49679301177cfb 29-30,96,98,101,103,179,205-250,278-626,655
+docs/docs/en/src/development/coding_style.md
+  s_7bcc5739648af0::t_0113f8f4f3f9d1 84-87
+docs/docs/en/src/development/contributing.md
+  s_7bcc5739648af0::t_c5475dd543798d 22-27
+docs/docs/en/src/development/lite_first.md
+  s_7bcc5739648af0::t_f616f0a1ee31dc 93-117
+docs/docs/en/src/guide/c_api.md
+  s_7bcc5739648af0::t_b112173a68522b 11-15
+docs/docs/en/src/guide/installation.md
+  s_7bcc5739648af0::t_acb44b554d7e09 20-21,36-37
+docs/docs/en/src/guide/pyvsag.md
+  s_7bcc5739648af0::t_664daf66c1b3e3 5,19-20,29-30,33-34,37-53,62-100,111-112,118-120,132,141,147,155-157,192-194,242,281,325-326
+docs/docs/en/src/guide/search_statistics.md
+  s_7bcc5739648af0::t_f10112b3476dc7 144-149
+docs/docs/en/src/indexes/README.md
+  s_7bcc5739648af0::t_f301ecb75fa169 19,23-24
+docs/docs/en/src/indexes/brute_force.md
+  s_7bcc5739648af0::t_7cb6180dca2588 73-80,82,107-110,115-119
+docs/docs/en/src/indexes/hgraph.md
+  s_7bcc5739648af0::t_ac3ce3ec1d2be3 81-83,87,92-93,103-104,110,118,120,129,135-187,223-258,276-293,493-494,497,500,503,507-525,532-654,771-817
+docs/docs/en/src/indexes/ivf.md
+  s_7bcc5739648af0::t_e4932a3c6d768a 82-83,90,95,104-115,123-124,305-308,311-316,348-385
+docs/docs/en/src/indexes/lazy_hgraph.md
+  s_7bcc5739648af0::t_6aa43d8fa087c8 82-93
+docs/docs/en/src/indexes/pyramid.md
+  s_7bcc5739648af0::t_6cdc65a53fa1bd 129,133,140-141,151,157-159,173-186,205-212,255-312,338,344-352,360,367-368,370-374
+docs/docs/en/src/indexes/simq.md
+  s_7bcc5739648af0::t_e3e4f676257ddd 14,18-20,96-109,116,118,124,132,134,241,264,274,276,278
+docs/docs/en/src/indexes/sindi.md
+  s_7bcc5739648af0::t_bd9788e4b322c1 74-76,92-93,270-276
+docs/docs/en/src/indexes/sindi_v2.md
+  s_7bcc5739648af0::t_6f38bc1b3cd5d6 74-76,105-110
+docs/docs/en/src/indexes/warp.md
+  s_7bcc5739648af0::t_fd6ec0dc36aae4 1-142
+docs/docs/en/src/misc/contributors.md
+  s_7bcc5739648af0::t_e6187faa4117bd 3,41-54
+docs/docs/en/src/quantization/rabitq.md
+  s_7bcc5739648af0::t_93c5a86c3522f9 91
+docs/docs/en/src/quantization/rabitq_split.md
+  s_7bcc5739648af0::t_de6f4d1bcee6ee 51,65-76,79,81,130,470-472,485-486,505,587,589
+docs/docs/en/src/resources/check_compatibility.md
+  s_7bcc5739648af0::t_0779bb862317ab 73-114
+docs/docs/en/src/resources/eval.md
+  s_7bcc5739648af0::t_bd1a503ad0a453 41-43,79,87-88,92-122,177-262,268
+docs/docs/en/src/resources/faq.md
+  s_7bcc5739648af0::t_31cf06801e571b 338-411
+docs/docs/en/src/resources/index_parameters.md
+  s_7bcc5739648af0::t_8c9c622d1bd6bd 3-5,51,95,100,163-164,169-170,177-179,183-184,214-218
+docs/docs/zh/src/SUMMARY.md
+  s_7bcc5739648af0::t_e73fd6b6c2550e 27
+docs/docs/zh/src/advanced/attribute_filter.md
+  s_7bcc5739648af0::t_8d60cee2fdcf14 34,140-141,150
+docs/docs/zh/src/advanced/build_cache.md
+  s_7bcc5739648af0::t_3488ee81425aea 74-79,129-172
+docs/docs/zh/src/advanced/calc_distance_by_id.md
+  s_7bcc5739648af0::t_19cbd768c952e5 84-86,94-99,101-103,105-111,115-127,148-151,194-196,230-232
+docs/docs/zh/src/advanced/hgraph_mci_companion.md
+  s_7bcc5739648af0::t_722c700ed175d8 13-15,55,74-76,88,93,220-221,297,368,371,376-377,379,384-440,444,466-472,482,487-489,496,538,574,607-608
+docs/docs/zh/src/advanced/introspection.md
+  s_7bcc5739648af0::t_04a737db744c02 52-53
+docs/docs/zh/src/advanced/iterator_search.md
+  s_7bcc5739648af0::t_963e3c87226737 92-120
+docs/docs/zh/src/advanced/search_reasoning.md
+  s_7bcc5739648af0::t_95b78355efbc28 78,103-105
+docs/docs/zh/src/api/dataset.md
+  s_7bcc5739648af0::t_0ded3c88670c51 55
+docs/docs/zh/src/api/index_class.md
+  s_7bcc5739648af0::t_cc20dc1ba4c60f 218-221,228-235
+docs/docs/zh/src/development/building.md
+  s_7bcc5739648af0::t_3d7ee57dc932b5 3,5,95,97,100,102,194,226,228-253,278-576,600
+docs/docs/zh/src/development/coding_style.md
+  s_7bcc5739648af0::t_a511fdc9c9c480 79-82
+docs/docs/zh/src/development/contributing.md
+  s_7bcc5739648af0::t_0692fca65e1b91 17-18
+docs/docs/zh/src/development/lite_first.md
+  s_7bcc5739648af0::t_bc61072360e6fa 76-93
+docs/docs/zh/src/guide/c_api.md
+  s_7bcc5739648af0::t_a5a1c9bd2794f6 10-13
+docs/docs/zh/src/guide/installation.md
+  s_7bcc5739648af0::t_64cc3405cc8e0e 4-6,52,54
+docs/docs/zh/src/guide/pyvsag.md
+  s_7bcc5739648af0::t_c045563bd03c98 3,14,21,25-26,29-42,51-82,93-94,99-100,112,121,127,135-136,166,211,247,284-285
+docs/docs/zh/src/guide/search_statistics.md
+  s_7bcc5739648af0::t_b47882c2c383bf 130-133
+docs/docs/zh/src/indexes/README.md
+  s_7bcc5739648af0::t_03dfab253704fa 18,22
+docs/docs/zh/src/indexes/brute_force.md
+  s_7bcc5739648af0::t_fb87c16f8dc57f 69-76,78,101-103,108-112
+docs/docs/zh/src/indexes/hgraph.md
+  s_7bcc5739648af0::t_cea9346dd1df96 69-70,74,79-80,90-91,97,105,107,116,122-172,203-238,255-266,393-394,397,400,403,407-424,431-493,598-634
+docs/docs/zh/src/indexes/ivf.md
+  s_7bcc5739648af0::t_d6569402361e44 76-77,84,89,98-109,117-118,271-274,277-281,310-341
+docs/docs/zh/src/indexes/lazy_hgraph.md
+  s_7bcc5739648af0::t_abf0ab7fc2bba3 75-84
+docs/docs/zh/src/indexes/pyramid.md
+  s_7bcc5739648af0::t_8389af99d40402 121,125,132-133,143,149-151,165-178,194-201,242-299,324,330-337,345,352-353,355-359
+docs/docs/zh/src/indexes/simq.md
+  s_7bcc5739648af0::t_fc74949dc16bf3 13,17-19,95-108,115,117,123,131,133,229,247,257,259,261
+docs/docs/zh/src/indexes/sindi.md
+  s_7bcc5739648af0::t_b5e39de7ca5ab2 68-69,85-86,243-248
+docs/docs/zh/src/indexes/sindi_v2.md
+  s_7bcc5739648af0::t_6401fa2f1ac4c9 72-73,102-107
+docs/docs/zh/src/indexes/warp.md
+  s_7bcc5739648af0::t_0b56632d8243b3 1-131
+docs/docs/zh/src/misc/contributors.md
+  s_7bcc5739648af0::t_a5e3d66a45f88e 3,40-53
+docs/docs/zh/src/quantization/rabitq.md
+  s_7bcc5739648af0::t_c34521aa742958 82
+docs/docs/zh/src/quantization/rabitq_split.md
+  s_7bcc5739648af0::t_d16c27e47b0a09 49,64-75,78,80,120,437-438,449,466,543,545
+docs/docs/zh/src/resources/check_compatibility.md
+  s_7bcc5739648af0::t_d40a73091292b5 65-99
+docs/docs/zh/src/resources/eval.md
+  s_7bcc5739648af0::t_df4cfa1ada6593 38-40,75,83,87-114,167-241,247
+docs/docs/zh/src/resources/faq.md
+  s_7bcc5739648af0::t_1addcbe12267bc 333-371
+docs/docs/zh/src/resources/index_parameters.md
+  s_7bcc5739648af0::t_a238d440e63944 47,89,94,153-154,159-160,167-168,172-173,200-202
+docs/landing/index.html
+  s_7bcc5739648af0::t_81e4b807323d04 68
+docs/landing/style.css
+  s_7bcc5739648af0::t_315c78f79a587d 150
+examples/cpp/115_index_pyramid_fused_split.cpp
+  s_7bcc5739648af0::t_2302ef2211c07e 1-164
+examples/cpp/306_feature_calculate_distance_by_id.cpp
+  s_7bcc5739648af0::t_07f50a1bc88a43 89-91,94-107
+examples/cpp/333_feature_hgraph_mci_clique_retirement.cpp
+  s_7bcc5739648af0::t_01b263fd0b7895 1-151
+examples/cpp/CMakeLists.txt
+  s_7bcc5739648af0::t_ea285c735239d6 29-31,195-197
+examples/cpp/README.md
+  s_7bcc5739648af0::t_d197b013018211 62,104
+examples/python/333_feature_eval_api.py
+  s_7bcc5739648af0::t_fb82b568423a4d 1-108
+examples/python/334_feature_eval_job.py
+  s_7bcc5739648af0::t_7c856c29b6225a 1-126
+examples/python/README.md
+  s_7bcc5739648af0::t_05b66a276a72de 44-45
+extern/openblas/openblas.cmake
+  s_7bcc5739648af0::t_6bbe073331107b 130-142,149,162
+include/vsag/constants.h
+  s_7bcc5739648af0::t_fcc1d261788e47 98,237-240,249,287
+include/vsag/dataset.h
+  s_7bcc5739648af0::t_feab5cd8cd9154 63-72,453-480,631-638
+include/vsag/index.h
+  s_7bcc5739648af0::t_b53f6bf83307cb 553-554,579-580,613-617,642-643,664-668
+include/vsag/lite/index.h
+  s_7bcc5739648af0::t_68f804eca061a6 112-116
+include/vsag/lite/persistent_index.h
+  s_7bcc5739648af0::t_7802ddfd355ee1 1-58
+include/vsag/search_profile.h
+  s_7bcc5739648af0::t_66246907871821 1-139
+include/vsag/search_request.h
+  s_7bcc5739648af0::t_39c4b64a71ff7f 29,112-114,225-248,281-289
+include/vsag/vsag_eval_c_api.h
+  s_7bcc5739648af0::t_bf80140c7a5f5d 1-88
+lite/CMakeLists.txt
+  s_7bcc5739648af0::t_365926a20962b1 61-68,134-151,173-175
+lite/README.md
+  s_7bcc5739648af0::t_8d9e3677c24f9f 22-28
+lite/benchmark/persistent_add/README.md
+  s_7bcc5739648af0::t_5ddce3cf297a9e 1-112
+lite/benchmark/persistent_add/before-replay-reserve.json
+  s_7bcc5739648af0::t_64866701be85dd 1-520
+lite/benchmark/persistent_add/benchmark.cpp
+  s_7bcc5739648af0::t_ecbbc6b94fe9f5 1-228
+lite/benchmark/persistent_add/library-size.json
+  s_7bcc5739648af0::t_276a5c93f95770 1-17
+lite/benchmark/persistent_add/results.json
+  s_7bcc5739648af0::t_fc8308ff5975a0 1-544
+lite/benchmark/persistent_add/run.py
+  s_7bcc5739648af0::t_5544c4f0af9029 1-240
+python/NOTICE
+  s_7bcc5739648af0::t_bd5d20639ba851 1-8
+python/licenses/LLVM-OpenMP.txt
+  s_7bcc5739648af0::t_8e2ce99615c38d 1-361
+python/pyproject.toml
+  s_7bcc5739648af0::t_73ffb59692e773 21
+python/pyvsag/_index.py
+  s_7bcc5739648af0::t_9a589ebe88f36f 15,72-93,95-97,99-100,102,222,224-226,230-231,360,364,378-386,390,400,456,485,489
+python/pyvsag/eval/__init__.py
+  s_7bcc5739648af0::t_62c0b62e98ee88 1-45
+python/pyvsag/eval/__main__.py
+  s_7bcc5739648af0::t_7ec9938a0946c1 1-39
+python/pyvsag/eval/_native.py
+  s_7bcc5739648af0::t_9c3372320c22ba 1-106
+python/pyvsag/eval/api.py
+  s_7bcc5739648af0::t_9f8c1fc5dfdb60 1-92
+python/pyvsag/eval/dataset.py
+  s_7bcc5739648af0::t_41f860c53c74b1 1-199
+python/pyvsag/eval/export.py
+  s_7bcc5739648af0::t_a26dd93278b632 1-213
+python/pyvsag/eval/job.py
+  s_7bcc5739648af0::t_0710938e6fd896 1-214
+python/setup.cfg
+  s_7bcc5739648af0::t_9e49261ddd73dd 17-19,25-33,37
+python/setup.py
+  s_7bcc5739648af0::t_2f6881558a4326 1,4,8-12,28-52,70-71,73-81,83-86,103-105,114-117,130-134,174-177
+scripts/ci/action_revision_diff.py
+  s_7bcc5739648af0::t_eb47ff5534e1b3 1-67
+scripts/ci/check-cxx-standards.py
+  s_7bcc5739648af0::t_4b1441eac5cfd6 34-35
+scripts/ci/check-selection-requirements.txt
+  s_7bcc5739648af0::t_14fa85ccf44d10 1
+scripts/ci/checks_paths.json
+  s_7bcc5739648af0::t_83be9bd9c14327 37-43
+scripts/ci/checks_policy.py
+  s_7bcc5739648af0::t_2816af4922edd5 10,19-23,26,39,42-48,51-53,69,71,97-126,130-135
+scripts/ci/collect_python_cache.sh
+  s_7bcc5739648af0::t_7f51e4dfb26d7e 1-11
+scripts/ci/hosted_cache_policy.cjs
+  s_7bcc5739648af0::t_f231986d2c8e42 1-77
+scripts/ci/macos_wheel_ci.py
+  s_7bcc5739648af0::t_b57d3f4457f243 1-183
+scripts/ci/main_ci_policy.py
+  s_7bcc5739648af0::t_6c3b2b79ddd9cf 39-40
+scripts/ci/main_ci_summary.py
+  s_7bcc5739648af0::t_549d92e147c790 26
+scripts/ci/python_ci.py
+  s_7bcc5739648af0::t_10bb7aac4991a6 1-203
+scripts/ci/select_checks.sh
+  s_7bcc5739648af0::t_04c57517f4e3d5 1-11
+scripts/coverage/compare_simd_coverage.py
+  s_7bcc5739648af0::t_154d3b9ffc4604 29-32,34-36,41,43-53
+scripts/linters/check-struct-names.py
+  s_7bcc5739648af0::t_8be073da7fc504 19-21
+scripts/python/check_macos_wheel.py
+  s_7bcc5739648af0::t_0569087fa61c5d 1-125
+scripts/python/check_wheel_libs.py
+  s_7bcc5739648af0::t_8db3f4299f587f 1-95
+scripts/python/local_build_wheel.sh
+  s_7bcc5739648af0::t_d627f4a0074784 4,9,21-24,68-71,85-87,92,98,103-110,113-118,121-130,135
+scripts/release/check_c_archive.sh
+  s_7bcc5739648af0::t_78776b9f198823 1-155
+scripts/release/check_concurrency_report.py
+  s_7bcc5739648af0::t_985168473a16f7 1-69
+scripts/release/check_cxx_archive.sh
+  s_7bcc5739648af0::t_775faa09becd14 1-83
+scripts/release/check_release_wheels.py
+  s_7bcc5739648af0::t_db7d249bbfc5cd 1-346
+scripts/release/check_verified_digests.sh
+  s_7bcc5739648af0::t_a0feb74b76afa8 1-99
+scripts/release/compatibility_fixtures.json
+  s_7bcc5739648af0::t_9dbe87d453b274 1-518
+scripts/release/dist_c.sh
+  s_7bcc5739648af0::t_f83d4b512dd6c8 1-96
+scripts/release/fetch_compatibility_fixtures.py
+  s_7bcc5739648af0::t_4d673200c0a58a 1-124
+scripts/release/make_release_manifest.py
+  s_7bcc5739648af0::t_13db8c0bab354b 1-301
+scripts/release/package_c_archive.sh
+  s_7bcc5739648af0::t_a6a18f8f4fa61e 1-91
+scripts/release/pin_compatibility_fixtures.py
+  s_7bcc5739648af0::t_090b208b3a1245 1-84
+scripts/release/publish_github.py
+  s_7bcc5739648af0::t_b6863d77d943d0 1-887
+scripts/release/publish_index.py
+  s_7bcc5739648af0::t_e77aacb0376c2a 1-485
+scripts/release/release_candidate.py
+  s_7bcc5739648af0::t_5a60e4438f1d2e 1-218
+scripts/release/smoke_pyvsag.py
+  s_7bcc5739648af0::t_f2dad0ec559e42 1-75
+scripts/release/tag_source.sh
+  s_7bcc5739648af0::t_c08fce5b484e6c 1-47
+scripts/testing/check_daily_functional_inventory.py
+  s_7bcc5739648af0::t_4d32529c9bf85b 1-52
+scripts/testing/daily_budget_policy.json
+  s_7bcc5739648af0::t_6791d25d5c645f 34-35
+scripts/testing/daily_counts.py
+  s_7bcc5739648af0::t_68d43eddeefa8a 1-127
+scripts/testing/daily_extra.py
+  s_7bcc5739648af0::t_6c4de847ef3a08 1-252
+scripts/testing/daily_job_report.py
+  s_7bcc5739648af0::t_5947b2e1c8d167 1-166
+scripts/testing/daily_matrix.json
+  s_7bcc5739648af0::t_d2395acda9ea04 44-45,62-63
+scripts/testing/daily_parameters.py
+  s_7bcc5739648af0::t_36acefada43806 7,9,11,16-17,49-51,60-61,63-68,75-76,91-104,122-199
+scripts/testing/daily_plan.py
+  s_7bcc5739648af0::t_2c1ab726588896 12,16-17,20-42,49-61,177-185,212-266,271-280,295-303,337-348,351,355
+scripts/testing/daily_report.py
+  s_7bcc5739648af0::t_7dcf2ca146f7e5 6,15-18,21,28,34,71,77-79,81-86,93-94,100-118,123-126,128,132,135-158,163-165,171-174,183-184,189-201,214-230,267-269,277-290,292-297,299-312,314-318,320,322-326,338-366,368,371,373-374,377,381-382,389
+scripts/testing/daily_run.py
+  s_7bcc5739648af0::t_4166ddf57ab900 13,16,35-45,47-114,118-119,123,125-146,148-165,173-178,185,193-195,207,212,214-219,223,232,234-237,257-261,263-269,289-348,359,375-377,379-380,385-390,421,471,477,479-489,492,496-497,499-506
+scripts/testing/daily_timing_history.json
+  s_7bcc5739648af0::t_1c3604c032af7f 3-4,1957-2708
+scripts/testing/nightly_coverage_badge.py
+  s_7bcc5739648af0::t_8e19bc0914f096 1-81
+src/algorithm/bruteforce/brute_force_half_input_test.cpp
+  s_7bcc5739648af0::t_fc7cfeb7e2166c 1-134
+src/algorithm/bruteforce/bruteforce.cpp
+  s_7bcc5739648af0::t_949cdfa6bf6c2f 17,20,23-25,31,40,53,56,113-161,164-168,170-171,176-179,187,191-193,220-232,242-249,254-262,267-275,277-283,291-299,306,315-325,334,360-369,371-379,383-384,386-393,396-399,402-404,803,805-812,814-816,828,834,854,1252-1256,1497,1501-1521,1551-1552,1559-1610
+src/algorithm/bruteforce/bruteforce.h
+  s_7bcc5739648af0::t_2650b1b9a93ba5 102-104,153-159,235
+src/algorithm/bruteforce/bruteforce_coverage_test.cpp
+  s_7bcc5739648af0::t_2955393e13b6c6 1-599
+src/algorithm/bruteforce/half_dense_export_test.cpp
+  s_7bcc5739648af0::t_ad7c9e12f4aa09 1-162
+src/algorithm/bruteforce/half_dense_matrix_test.cpp
+  s_7bcc5739648af0::t_e542f70566ce7c 1-285
+src/algorithm/bruteforce/half_dense_query_matrix_test.cpp
+  s_7bcc5739648af0::t_863e2842c621cc 1-577
+src/algorithm/bruteforce/half_dense_test_fixture.h
+  s_7bcc5739648af0::t_e6292935c66a76 1-207
+src/algorithm/build_cache.cpp
+  s_7bcc5739648af0::t_cd541ae68092a4 17-20,74-77,91-106,111,114-122,126,129,133-230,232,234-236
+src/algorithm/build_cache.h
+  s_7bcc5739648af0::t_202c165aa051f4 20,48-49
+src/algorithm/hgraph/CMakeLists.txt
+  s_7bcc5739648af0::t_ad9fbea54fabfe 4
+src/algorithm/hgraph/analyzer_native_stats_test.cpp
+  s_7bcc5739648af0::t_68a946b8e982fc 1-94
+src/algorithm/hgraph/hgraph.cpp
+  s_7bcc5739648af0::t_bf1aae94da5eb0 37-38,89-90,129-150,154-157,203-208,234-236,319-330,509-517,538-541,750-757,861-913,919-923,1015-1017,1041-1043,1111-1136,1139-1148,1164,1177-1187,1189,1206,1208-1217,1246-1251,1254,1259-1265,1309-1314,1369-1370,1374-1375,1398-1399
+src/algorithm/hgraph/hgraph.h
+  s_7bcc5739648af0::t_fcf1af1147d31b 106,117,290-292,392-398,484,550-551,557-570,643-644,708,779,1234-1243,1246,1303-1304,1310-1312,1345-1346,1404,1409-1410
+src/algorithm/hgraph/hgraph_add_test.cpp
+  s_7bcc5739648af0::t_d359a9bc8c2ef3 31,35,44,117-121,135-139,149-150,155,355-744,890,997-1028,1037,1136,3008
+src/algorithm/hgraph/hgraph_build.cpp
+  s_7bcc5739648af0::t_136cf69d2d1cc6 23,27,36,45,70,103-145,217,284,326-328,330-331,481,522-538,541-574,580-581,584,611-612,653-655,681-699,713-724,860-862,901-902,912,943,951,1136,1151,1192-1198,1353-1354,1358-1363,1432-1441,1458,1570,1582,1702-1710,1786-1788,1976,2140,2508-2606,2666-2678
+src/algorithm/hgraph/hgraph_build_test.cpp
+  s_7bcc5739648af0::t_3c52c64518e2a0 16-18,20-22,98-178,225-250,462-573
+src/algorithm/hgraph/hgraph_continue_session.cpp
+  s_7bcc5739648af0::t_8a0d1005ca1446 99
+src/algorithm/hgraph/hgraph_early_stop_test.cpp
+  s_7bcc5739648af0::t_528a12205b817d 1-361
+src/algorithm/hgraph/hgraph_fgim.cpp
+  s_7bcc5739648af0::t_3df9ebf246c259 18,21-22,24,27-29,34-71,81,85,88,163,182,188,193-200,206,214-216,220-221,231,234,239-241,245-827
+src/algorithm/hgraph/hgraph_fgim.h
+  s_7bcc5739648af0::t_d6ea2491fcdb52 26,39-65,70-107,109-111,114-123,126-127
+src/algorithm/hgraph/hgraph_fgim_test.cpp
+  s_7bcc5739648af0::t_9e328ab3a21bae 18,20,28-30,32-35,139-144,180-273,291-292,303-305,449-452,565-1456
+src/algorithm/hgraph/hgraph_mci.cpp
+  s_7bcc5739648af0::t_de39233a9059f6 24-25,32,43,1033,2271-2439,2449-2462,2758,2773-2791,2795-2796,2800-2806,2811-2824
+src/algorithm/hgraph/hgraph_mci_add.h
+  s_7bcc5739648af0::t_dfaca08b4f14e3 86,88-90
+src/algorithm/hgraph/hgraph_mci_parameter_table.h
+  s_7bcc5739648af0::t_afd2e1a8d23ef4 1-317
+src/algorithm/hgraph/hgraph_mci_test.cpp
+  s_7bcc5739648af0::t_da9dbc23517ef2 19,33,40-42,61-66,566-1153,3756-3790,4491-5252
+src/algorithm/hgraph/hgraph_parallel_deserialize.cpp
+  s_7bcc5739648af0::t_ca5a94fbabb0b5 27,157-162,174-188,190-209,219-221
+src/algorithm/hgraph/hgraph_parallel_deserialize_test.cpp
+  s_7bcc5739648af0::t_24735d87ae68c7 27,36,39-40,42,44-45,295-310,443-469,950-1000,1148-1836
+src/algorithm/hgraph/hgraph_param_mapping.cpp
+  s_7bcc5739648af0::t_63c8f9f776c825 22,24,200-201,273-274,278,280-281,354-355,359-361,409-412,433-437
+src/algorithm/hgraph/hgraph_parameter.cpp
+  s_7bcc5739648af0::t_565f5facd9b915 18-19,21-22,30,35,51-63,97-106,160-161,192-199,205-213,246-247,249-250,252-253,255,301-310,317-318,324-326,347-348,391-395,409-411,420-524,549-551,553-561,563-573,575-598,603-612,614,619,624,628-630,632-633,636-639,643-656,658,661
+src/algorithm/hgraph/hgraph_parameter.h
+  s_7bcc5739648af0::t_34420d8b3a44c9 50,85-87,101,133-147,150-151,155-156
+src/algorithm/hgraph/hgraph_parameter_test.cpp
+  s_7bcc5739648af0::t_bb1d1fdab7e30a 22,513-548,841-880,907-953
+src/algorithm/hgraph/hgraph_pipnn_add.cpp
+  s_7bcc5739648af0::t_54edac6d00d1f1 1-270
+src/algorithm/hgraph/hgraph_pipnn_add.h
+  s_7bcc5739648af0::t_4aa8baada01b05 1-49
+src/algorithm/hgraph/hgraph_pipnn_rows.h
+  s_7bcc5739648af0::t_9c7cd6d07b05a0 1-121
+src/algorithm/hgraph/hgraph_pipnn_test.cpp
+  s_7bcc5739648af0::t_9e5e58c54eea3d 391-435,459-470,715-721,724,726-740,745,882-962,1549-1682
+src/algorithm/hgraph/hgraph_search.cpp
+  s_7bcc5739648af0::t_5c1d4635704bf8 145-148,368-369,383-387,714-749,794-814,819-830,977,982,984,990,1218,1265-1277,1286,1306,1321,1334
+src/algorithm/hgraph/hgraph_serialize.cpp
+  s_7bcc5739648af0::t_9e59315b7865ed 27,406-410,417-418,480-482,490-492,540-544,626-629,637-639,652-653,1150,1272-1275,1283-1358,1370-1371,1373,1464-1477,1512,1551-1557
+src/algorithm/hgraph/mci_add_candidates.h
+  s_7bcc5739648af0::t_6589887b18ff07 1-54
+src/algorithm/hgraph/pipnn_storage_build.h
+  s_7bcc5739648af0::t_665bc8dbd8c719 27,53,56,113
+src/algorithm/inner_index_interface.cpp
+  s_7bcc5739648af0::t_e6ca432b09a7d4 40,44,51-81,519-521,528,566-569,585-587,591-593,596,607-611,613,620-621,623-624,638-643,664-667,676-678,683,691-712,735-738,742-745,748,776-778,781,888-892,939-969,1009,1169,1171-1172,1174-1187,1189-1192,1201,1255-1259,1285,1287-1289,1291,1301,1314-1317
+src/algorithm/inner_index_interface.h
+  s_7bcc5739648af0::t_1e3735529904ae 20,50-59,62-63,120-121,169-170,193,205,371-374,602-607,651
+src/algorithm/ivf/gno_imi_partition.cpp
+  s_7bcc5739648af0::t_863d83f8b2d59c 28,93-112,187-332
+src/algorithm/ivf/gno_imi_partition.h
+  s_7bcc5739648af0::t_eb7fed221e196f 25,37-39
+src/algorithm/ivf/gno_residual_rows.h
+  s_7bcc5739648af0::t_5aa26a6ab93fcf 1-57
+src/algorithm/ivf/gno_training_rows_test.cpp
+  s_7bcc5739648af0::t_45ed083a06245a 1-174
+src/algorithm/ivf/ivf.cpp
+  s_7bcc5739648af0::t_3fcfab337f6d19 42,62-63,66-67,284-285,433-444,493-495,497,642-644,658-660,753,757,763-772,779
+src/algorithm/ivf/ivf.h
+  s_7bcc5739648af0::t_68ce6a522420b4 93-97,166-168,178-186,199-203,205,220-221
+src/algorithm/ivf/ivf_build.cpp
+  s_7bcc5739648af0::t_6c4ba82c8ffdc8 27,35-36,38,161-213,252,262-279,301-309,345-356,360-361
+src/algorithm/ivf/ivf_factory_half_test.cpp
+  s_7bcc5739648af0::t_da98b89390866d 1-152
+src/algorithm/ivf/ivf_half_input_test.cpp
+  s_7bcc5739648af0::t_aa41d028f746a4 1-362
+src/algorithm/ivf/ivf_input.h
+  s_7bcc5739648af0::t_887cc17680c09c 1-92
+src/algorithm/ivf/ivf_modify.cpp
+  s_7bcc5739648af0::t_f35312fcf34cba 19,28-34,41-49
+src/algorithm/ivf/ivf_nearest_partition.cpp
+  s_7bcc5739648af0::t_ac129e593450bc 20,35,37,39,50,97-101,110-112,132-147,149-181,185-186,188-189,224,339-341,429-441,445-449,464,467-486,509-514,519,529-532,559
+src/algorithm/ivf/ivf_nearest_partition.h
+  s_7bcc5739648af0::t_9f1669a4c29860 54-61,116-121
+src/algorithm/ivf/ivf_parameter_test.cpp
+  s_7bcc5739648af0::t_6588f58170cc13 18,20,23-34,37,39-44,48,311,317-323,326,333,340,343,353-359,362,1065-1783
+src/algorithm/ivf/ivf_partition_strategy_parameter.cpp
+  s_7bcc5739648af0::t_75885b7f0ba8bd 75-78,127-144,163-166,182,206-211,221
+src/algorithm/ivf/ivf_partition_strategy_parameter.h
+  s_7bcc5739648af0::t_d5d91fe0adb75d 30-31,42-43,80-81
+src/algorithm/ivf/ivf_partition_strategy_parameter_test.cpp
+  s_7bcc5739648af0::t_13a19167f946eb 60-72
+src/algorithm/ivf/ivf_search.cpp
+  s_7bcc5739648af0::t_601ff463d26123 17-20,23,30,48-49,59-164,229-230,232,234-253,271,508,510-518,525-569,593-597,599-600,618-626,677-679,681,744,787-818,820,827-836,864,907,911-912,924,940,944,959-960,1011
+src/algorithm/ivf/ivf_training_rows_test.cpp
+  s_7bcc5739648af0::t_3b8046ac9037fb 1-206
+src/algorithm/lazy_hgraph/lazy_hgraph.cpp
+  s_7bcc5739648af0::t_be5603fa750ffa 30,113-117,168-173,193-203,284
+src/algorithm/lazy_hgraph/lazy_hgraph_half_input_test.cpp
+  s_7bcc5739648af0::t_25cfd2f1498f2a 1-16
+src/algorithm/lazy_hgraph/lazy_hgraph_test.cpp
+  s_7bcc5739648af0::t_a14e22d174fbee 725-827
+src/algorithm/mci/mci_coverage_test.cpp
+  s_7bcc5739648af0::t_8277cee9c1598b 1-678
+src/algorithm/mci/mci_seed_clique.h
+  s_7bcc5739648af0::t_266bc61effaecb 1-268
+src/algorithm/pipnn_quantized_add_test.cpp
+  s_7bcc5739648af0::t_c011e3a39f9e40 1-742
+src/algorithm/pyramid/pyramid.cpp
+  s_7bcc5739648af0::t_09a553256b8e58 20,34,39,46,251-296,676-705,732-748,766,824-826,846-860,870-885,887-922,925-959,968,970,978-986,1000-1003,1005-1009,1355-1384,1421-1425,1433-1442,1454,1458,1537-1540,1543,1570-1589,1593-1604,1651-1668,1711-1712,1880,2033-2034,2040-2052,2055,2120-2212,2225-2228,2259-2268,2274-2278,2282-2285,2343,2373-2374,2376-2381,2386-2397,2440-2492,2497-2551,2585-2588,2594-2722,2729,2909-2910,2912-2913,3014-3015,3021-3022,3053-3067,3071-3092,3107-3108,3136-3137,3141-3142,3151,3163,3199-3200,3206-3208,3210-3211,3453-3454,3473-3476,3488-3489,3815-3817,3898-3899,3902,4138-4139,4178-4180,4234,4237-4241,4279-4283,4292-4324,4342-4344,4359-4361,4508-4511,4546,4573,4581-4608,4718,4725-4726,4731
+src/algorithm/pyramid/pyramid.h
+  s_7bcc5739648af0::t_aaea4721490056 36,39,61-62,82,119-123,164-166,179-185,261-263,313-315,318,325-333,670-676,679-685,716-732,748-777,790
+src/algorithm/pyramid/pyramid_analyzer_coverage_test.cpp
+  s_7bcc5739648af0::t_cbd03c26f50490 1-567
+src/algorithm/pyramid/pyramid_build_cache.cpp
+  s_7bcc5739648af0::t_74d1b63515679f 176-204
+src/algorithm/pyramid/pyramid_build_cache.h
+  s_7bcc5739648af0::t_3306f9c4ceb459 54-59
+src/algorithm/pyramid/pyramid_fast_build.cpp
+  s_7bcc5739648af0::t_39bf3cb13198c3 24
+src/algorithm/pyramid/pyramid_index_node.cpp
+  s_7bcc5739648af0::t_416afec804e937 20,41-87,133,140,144-145,187-190,197-198,221,223-224,381,392-394
+src/algorithm/pyramid/pyramid_index_node.h
+  s_7bcc5739648af0::t_4be902f816c26f 24,39,43-46,73,131-134,136,143-144,149,151,204
+src/algorithm/pyramid/pyramid_native_stats_test.cpp
+  s_7bcc5739648af0::t_5d366081b476bd 1-118
+src/algorithm/pyramid/pyramid_test.cpp
+  s_7bcc5739648af0::t_321cf1cf6ace2b 22,26,29,40,270-280,341-344,351-355,456,470-472,485-492,498-551,2892,2994-3096,3162-3429
+src/algorithm/pyramid/pyramid_zparameters.cpp
+  s_7bcc5739648af0::t_182954a4aa52d7 29,283-291,353-389,454-460,490-492,499
+src/algorithm/pyramid/pyramid_zparameters.h
+  s_7bcc5739648af0::t_6349aa1556dae5 38-39,90-91
+src/algorithm/pyramid/pyramid_zparameters_test.cpp
+  s_7bcc5739648af0::t_206c41c2b73a45 1100-1136
+src/algorithm/simq/simq.cpp
+  s_7bcc5739648af0::t_24a6154cb9713b 23,41,47,141,190,199,210-213,215,228,233-234,236-258,264,269,282,304,316,320-326,341-425,428,433,436-445,448-449,470-491,493-506,511-561,564,585-587,591-640,644-647,649-659,662-668,671-675,702,714-716,720-722,728-729,743,748,765-769,774-782,794-795,814,818-837,880-882,884,888-893,899,903-904,906,909,912-914,917,919-929,933-934,937-947,949,951-952,965-983,985-987,989-1026,1031,1075-1076,1079-1081,1085-1087,1094-1095,1102-1103,1114,1117-1121,1153,1159-1163,1166-1167,1197,1237-1239,1272,1702-1705,1723,1738,1879-1882,1898,1913,2017-2020,2024,2026,2110,2115,2295-2302,2343-2346,2369-2370
+src/algorithm/simq/simq.h
+  s_7bcc5739648af0::t_d6dfd757b44def 138-147,213,223-224
+src/algorithm/simq/simq_parameter.cpp
+  s_7bcc5739648af0::t_14fd4f70c027e6 33,65-66,114
+src/algorithm/simq/simq_parameter.h
+  s_7bcc5739648af0::t_f429272c944ead 42
+src/algorithm/sindi/sindi.cpp
+  s_7bcc5739648af0::t_487c9f3f8154be 2216,2227,2276-2279,2301,2326,2361
+src/algorithm/sindi/sindi_analyzer_coverage_test.cpp
+  s_7bcc5739648af0::t_2a6a8e2b66e67f 1-896
+src/algorithm/sindi/sindi_dmq_test.cpp
+  s_7bcc5739648af0::t_19b3fe24fc48f0 180,185-188
+src/algorithm/sindi/sindi_parameter_test.cpp
+  s_7bcc5739648af0::t_d24262223bdeca 508-510
+src/algorithm/sindi/sindi_test.cpp
+  s_7bcc5739648af0::t_9a3c63c204c043 19,947,1114-1117,1440-1446
+src/algorithm/sindi_metadata_filter.cpp
+  s_108ff8d75449a5::t_1bdbf8feba8ba2 106,128
+src/algorithm/sindi_v2/sindi_v2.cpp
+  s_7bcc5739648af0::t_94e7f88b93b014 239,247-248,450,455-456,2239,2296-2299,2316,2341,2351,2450,2455-2456
+src/algorithm/sindi_v2/sindi_v2_test.cpp
+  s_108ff8d75449a5::t_9db8840bfe9f26 38-42,45,47,1746-1748,2211-2216,2339-2879
+src/analyzer/hgraph_analyzer.cpp
+  s_7bcc5739648af0::t_c7b5726a7c8703 19,350-357,359-372,378-379,382
+src/analyzer/pyramid_analyzer.cpp
+  s_7bcc5739648af0::t_1b7de0c346997a 22,31,795-812,815-819,826-827,830,975-990,1207-1209
+src/constants.cpp
+  s_7bcc5739648af0::t_c47705b818e08d 98,198-201,210,248
+src/datacell/bucket_datacell.h
+  s_7bcc5739648af0::t_80bbf954510b63 110-166
+src/datacell/bucket_datacell_test.cpp
+  s_7bcc5739648af0::t_842711e790e9bc 2732-3213
+src/datacell/bucket_interface.h
+  s_7bcc5739648af0::t_5882cfdc089c31 22,31,142-149
+src/datacell/bucket_training_rows_test.cpp
+  s_7bcc5739648af0::t_fd3ba40caa9e25 1-99
+src/datacell/clique_datacell.cpp
+  s_7bcc5739648af0::t_a6c0547f3ceaf9 21,75-78,86-88,114-116,156-360,385-399,426-429,445-447,459,461-484,511-516,694-709,711,738-751,753-754,828-829,866-867,872-874,914-916,945-948,952-954,962-964
+src/datacell/clique_datacell.h
+  s_7bcc5739648af0::t_e228c21e299cf1 19,53-54,102,106,108-111,113-115,118-130,135,171-181,243-244,249-250,252-254,339-353,371-384
+src/datacell/code_slot_flatten_adapter.cpp
+  s_7bcc5739648af0::t_05e1a4aba195dc 98-106
+src/datacell/disk_sindi_term_datacell_test.cpp
+  s_7bcc5739648af0::t_a8d7dce475d8fe 31,638-1112
+src/datacell/duplicate_group_resolver.h
+  s_7bcc5739648af0::t_d5a84b2c540c96 1-60
+src/datacell/duplicate_group_resolver_test.cpp
+  s_7bcc5739648af0::t_43c11506533db6 1-71
+src/datacell/flatten_code_writer.h
+  s_7bcc5739648af0::t_84f90e0dc4d188 1-36
+src/datacell/flatten_datacell.h
+  s_7bcc5739648af0::t_44c734994c5108 27,37-38,43,46-48,62-66,70-74,85-96,108-118,190-195,314-326,340-342,365-376,447,595-604
+src/datacell/flatten_datacell_factory_impl.h
+  s_7bcc5739648af0::t_861be2a08b8bc0 26,35-39
+src/datacell/flatten_datacell_test.cpp
+  s_7bcc5739648af0::t_8fa715040e1ba0 149-233,950,1015-1019,1183-1193
+src/datacell/flatten_interface.cpp
+  s_7bcc5739648af0::t_33f0c6b870479b 23-60
+src/datacell/flatten_interface.h
+  s_7bcc5739648af0::t_fd3757dc302239 37,39,48-68,88-92,221-228,625-631,665-672
+src/datacell/flatten_interface_test.cpp
+  s_7bcc5739648af0::t_54655117a24060 18-19,21-24,26-27,33-99,215-564
+src/datacell/flatten_pairwise_distance_interface.h
+  s_7bcc5739648af0::t_396a329beeaa96 18-19,44-53
+src/datacell/hgraph_rabitq_fused_datacell.cpp
+  s_7bcc5739648af0::t_1b2a16ca135aac 21,25,34,74-82,103-105,120-122,191-198,201-237,248-262,266-269,285-289,307,367-368,381-396,414-415,460-461,503-511,522-523
+src/datacell/hgraph_rabitq_fused_datacell.h
+  s_7bcc5739648af0::t_006c470ca4ed75 17,24,28,52-70,107-108,116-121,150-152,194-196,214,224-255,325-328
+src/datacell/hgraph_rabitq_fused_datacell_test.cpp
+  s_7bcc5739648af0::t_dce44d304df408 30-154
+src/datacell/multi_vector_datacell.h
+  s_7bcc5739648af0::t_85c1a9c97de46a 34-39,89-97
+src/datacell/multi_vector_datacell.inl
+  s_7bcc5739648af0::t_08c9253233a484 25,75-113,123-124,133-141,184-185,212-213,333-334
+src/datacell/multi_vector_datacell_test.cpp
+  s_7bcc5739648af0::t_88ee1f1a2620b2 316-323
+src/datacell/rabitq_fused_code_storage.h
+  s_7bcc5739648af0::t_601057a4b7c7e8 17,19,25-46,53-58,72-76,89-98,104-110
+src/datacell/rabitq_split_bucket_datacell.cpp
+  s_7bcc5739648af0::t_683203a71bb44b 41-48
+src/datacell/rabitq_split_datacell.h
+  s_7bcc5739648af0::t_8f4838e09417a6 31,35,127,199-202,208-209,260-261,280-331,335,361,382,1123-1128,1520-1521,1596-1616,1768-1789,1989-1999,2085-2089,2092,2097,2130-2166,2192-2194,2296-2299,2310-2337,2357-2358,2368-2372,2978-2998,3306,3308-3309,3348-3378,3387,3394,3412-3422,3433,3443,3447,3471-3474,3483
+src/datacell/rabitq_split_datacell_test.cpp
+  s_7bcc5739648af0::t_835a41722d05f9 20,25,33,35-36,38-44,346-347,349-364,367-370,384,391,397-400,402,406,409,411,419,425,431,433,455-1217
+src/datacell/rabitq_split_half_input_test.cpp
+  s_7bcc5739648af0::t_fbd10803cc7576 127-131
+src/datacell/sparse_dmq_datacell_test.cpp
+  s_7bcc5739648af0::t_614f155a548d10 127-211
+src/datacell/sq8_pairwise_datacell.h
+  s_7bcc5739648af0::t_1f52ec1f565656 1-82
+src/datacell/token_code_interface.h
+  s_7bcc5739648af0::t_315dd5a3117c54 7-10,13-14,23-31
+src/datacell/training_rows_split_test.cpp
+  s_7bcc5739648af0::t_b76050af90ebba 1-111
+src/dataset_impl.cpp
+  s_7bcc5739648af0::t_afd5417407a384 21,36-51,86-103,389,391-392,400-401,403,405,407,410-412,416,423,426,428,432,547,587,612-627,676-679,713-718,818-823,964-971,1026-1035,1192-1200
+src/dataset_impl.h
+  s_7bcc5739648af0::t_4e2a076fc9ef4e 50-51,295-308,431-444,477-479
+src/dataset_impl_test.cpp
+  s_7bcc5739648af0::t_dbd032b9b92575 25,846-956,1320-1908
+src/factory/factory_test.cpp
+  s_7bcc5739648af0::t_542f3782e4042a 17-20,22-23,25-29,33-36,39,41-42,173-852
+src/impl/cluster/CMakeLists.txt
+  s_7bcc5739648af0::t_fd605f79751b1b 17
+src/impl/cluster/e_means_cluster.cpp
+  s_7bcc5739648af0::t_64c67071d6d242 1-334
+src/impl/cluster/e_means_cluster.h
+  s_7bcc5739648af0::t_e8f95c548010e4 1-100
+src/impl/cluster/e_means_cluster_test.cpp
+  s_7bcc5739648af0::t_672c215dd887f6 1-282
+src/impl/cluster/kmeans_cluster.cpp
+  s_7bcc5739648af0::t_73451461f98c70 31,441-691,752-817
+src/impl/cluster/kmeans_cluster.h
+  s_7bcc5739648af0::t_4b83422a7f48ea 21,27-28,75-102,109-110,113-119
+src/impl/cluster/kmeans_cluster_test.cpp
+  s_7bcc5739648af0::t_35e881e4e408c4 18-20,22-24,32-34,38,418-852
+src/impl/cluster/kmedoids_cluster_test.cpp
+  s_7bcc5739648af0::t_58ae8bb0513e78 144-253
+src/impl/cluster/typed_emeans_test.cpp
+  s_7bcc5739648af0::t_eaa31ac4ff85a9 1-56
+src/impl/cluster/typed_kmeans_cluster_test.cpp
+  s_7bcc5739648af0::t_f07aa4db220daa 1-455
+src/impl/cluster/typed_kmeans_input.h
+  s_7bcc5739648af0::t_f56495b5ebeee6 1-219
+src/impl/filter/inner_id_wrapper_filter_test.cpp
+  s_7bcc5739648af0::t_758a92bedd7a60 124-146
+src/impl/inner_search_param.h
+  s_7bcc5739648af0::t_2287cf8d1ac023 50-51
+src/impl/label_table/label_table.cpp
+  s_7bcc5739648af0::t_1c20bd7be2b845 97,233,261,317,344-346
+src/impl/label_table/label_table.h
+  s_7bcc5739648af0::t_2b961715dc6111 66,188-190,200,213,222,228-231,234,239-241,275-279,314,341,403-404,486-487,489-490,494,498-505,507,532-535,537,605,630,674
+src/impl/label_table/label_table_test.cpp
+  s_7bcc5739648af0::t_24dca18f831278 757-769,919-950
+src/impl/odescent/odescent_graph_builder.cpp
+  s_7bcc5739648af0::t_af28a2d82579e6 74-90,111,117-124
+src/impl/odescent/odescent_graph_builder.h
+  s_7bcc5739648af0::t_e063f4f18b7731 100-108
+src/impl/pipnn/CMakeLists.txt
+  s_7bcc5739648af0::t_6811ff74a1cede 17-18
+src/impl/pipnn/pipnn_build_cache.h
+  s_7bcc5739648af0::t_ba75301649fd0c 1-110
+src/impl/pipnn/pipnn_cng_pruning.h
+  s_7bcc5739648af0::t_3aa77fd39b0015 1-111
+src/impl/pipnn/pipnn_graph_builder.cpp
+  s_7bcc5739648af0::t_e386c221164d19 20-21,24,30,32,35,37,42,46-47,54-56,60-64,70,78,82-83,101-275,321,341,357-358,360,362-363,365,390-395,397,400-404,407-412,418-421,423-425,435-460,463-468,471,473-474,479-495,497-510,512,514-549,552-553,555-576,587,595-597,619-620,624-639,643-674,678-683,686-708,711-714,720-721,727-728,730-731,735,743-782,784-788,791,794-798,800-804,809-817,824-829,836-849,851-860,867-925,943,946,952-962,968,972,982-984,987-1013,1015-1020,1024-1036,1042-1050,1053-1057,1060-1098,1102-1107,1110-1469,1488,1490-1493,1495-1498,1500-1503,1505-1515,1520-1523,1526-1530,1532-1547,1550-1570,1572-1575,1578,1581,1586-1589,1591,1593,1596-1619,1621-1626,1629-1630,1632,1635-1637,1640-1643,1645-1661,1663-1669,1676-1679,1681-1687,1691-1693,1699,1707-1708,1776,1792-1793,1798-1801,1809-1812,1816-1820,1825-1828,1830-1832,1850-1853,1865-1868,1877-1878,1913,1959-1960,1962-1963,1970-2014,2017-2026,2028,2039-2043,2047-2056,2059-2061,2069,2071,2079-2080,2084,2089-2172,2176-2192,2194-2195,2197-2203,2213,2218,2220-2280,2300-2301,2307,2347-2593,2595,2601-2707,2710-2716,2720-2726,2730-2740,2742,2750,2753,2756-2798,2801,2826,2852,2860,2869,2893,2898,2901-2906,2908,2913,2919,2935-2937,2942-2949,2951-2952,2956,2960-2961,2963,2971,2974,2980,2982,2996-3001,3004,3013-3032,3034-3048,3052,3055-3061,3063,3065,3068-3078,3080-3091,3095-3109,3113-3117,3119-3124,3136,3139-3140,3147,3157-3160,3166,3170,3182-3189,3192-3197,3200-3380,3383-3386,3390,3392,3398-3401,3415-3447,3449-3450,3464-3465,3487-3693,3695-3946,3948-3969,3972-4340,4342-4343,4347-4350,4409-4415,4423-4427,4462-4468,4474-4482,4492,4496-4519,4541-4545,4549-4554,4579-4581,4587-4588,4593-4754,4758-4769,4780,4788-4791,4795-4797,4799-4810,4821,4825,4829-4831,4847-4858,4860,4867-4873,4875-4882
+src/impl/pipnn/pipnn_graph_builder.h
+  s_7bcc5739648af0::t_450bb759dcaae0 18-20,24,32-36,39,52-57,60,68-69,72-73,98-101,110-132,134-142,148-151
+src/impl/pipnn/pipnn_graph_builder_test.cpp
+  s_7bcc5739648af0::t_9c560b88dab913 20-21,29,33,39-40,47-49,51,53,447-486,650-653,1302-1333,1456-2693
+src/impl/pipnn/pipnn_incremental.cpp
+  s_7bcc5739648af0::t_1de5e49c17283e 1-407
+src/impl/pipnn/pipnn_incremental.h
+  s_7bcc5739648af0::t_bbfc66a46cf0cf 1-273
+src/impl/pruning_strategy_test.cpp
+  s_7bcc5739648af0::t_d14d9d1b93633e 20,22-23,25,27-32,478-795
+src/impl/reasoning/reasoning_types.cpp
+  s_7bcc5739648af0::t_d25739640db58e 49-50
+src/impl/reasoning/reasoning_types.h
+  s_7bcc5739648af0::t_33a71226cc27e1 48
+src/impl/reasoning/reasoning_types_test.cpp
+  s_7bcc5739648af0::t_a819606581748b 37-38
+src/impl/reorder/flatten_reorder.cpp
+  s_7bcc5739648af0::t_e0395d8cb1e657 50-71,95-107,109-122,162-201,376,380-385,416-417,428-430,472-486,574,582,651-655,698-699,705-706,710-711,714-718,720-722,726-730
+src/impl/reorder/flatten_reorder.h
+  s_7bcc5739648af0::t_1e2dfa1c526968 54-56
+src/impl/reorder/flatten_reorder_test.cpp
+  s_7bcc5739648af0::t_c36c913c5f7848 17,21,24-26,29,75-333
+src/impl/runtime_parameter.h
+  s_7bcc5739648af0::t_48acf4345bcd4d 29-30,41-45,55
+src/impl/searcher/basic_searcher.cpp
+  s_7bcc5739648af0::t_817eaaddf9165c 23,30,45,68-83,209-210,363-364,627-638,779-781,791-793,880-888,983-985,994-996
+src/impl/searcher/basic_searcher_test.cpp
+  s_7bcc5739648af0::t_4294e6c63ba096 18-19,23-24,30,34-35,157-293,430-448,626,659-660,663-666,748-1275
+src/impl/searcher/distance_early_stop.h
+  s_7bcc5739648af0::t_2b6ec40f9730fc 1-76
+src/impl/searcher/distance_early_stop_test.cpp
+  s_7bcc5739648af0::t_e439a8597d884e 1-81
+src/impl/searcher/hgraph_rabitq_searcher.cpp
+  s_7bcc5739648af0::t_ecad09764c09ed 26,29,66,69-70,93,124-125,545,552,578-593,633,637-638,653,655-663,694-702,743-754,785-796,828,840-841,843,887,889,941,970-976,978,980-983,1003-1014,1066-1091,1179-1182,1222,1300-1301,1371-1376,1423-1433,1435-1449,1478-1479
+src/impl/searcher/hgraph_rabitq_searcher_test.cpp
+  s_7bcc5739648af0::t_546cb07d13f1a3 19,21,25-26,38,40-41,631-1487
+src/impl/searcher/hybrid_mci_searcher.cpp
+  s_7bcc5739648af0::t_a0595394627823 203-205,207-208,210,351,353,359-384,386-388
+src/impl/searcher/hybrid_mci_searcher_test.cpp
+  s_7bcc5739648af0::t_33ebea6b8ab1d0 18-19,21,25,178-288
+src/impl/searcher/mci_fullseed_test.cpp
+  s_7bcc5739648af0::t_a5d1ed1a5561c8 122-123,146-148
+src/impl/searcher/mci_packed_filter_test.cpp
+  s_7bcc5739648af0::t_0c7c3a17c9eefc 1-198
+src/impl/searcher/mci_searcher.cpp
+  s_7bcc5739648af0::t_92df8efce73729 375-387,390
+src/impl/searcher/mci_searcher_test.cpp
+  s_7bcc5739648af0::t_e76ff6aab0fc54 92-110,114-117,126,128-144
+src/impl/searcher/parallel_searcher.cpp
+  s_7bcc5739648af0::t_b000946017497b 22,30-31,33,136-145,208-210,218-220,267-268,321-331,381-383,385,453-455,462-464
+src/impl/searcher/parallel_searcher_test.cpp
+  s_7bcc5739648af0::t_b3cf3b31e5815c 18-22,24,27-29,32-33,37-78,104-106,134-135,137-145,147,288-715
+src/impl/transform/fht_kac_rotate_transformer.h
+  s_7bcc5739648af0::t_ee170a72a2fbe3 46-50
+src/impl/transform/pca_transformer.cpp
+  s_7bcc5739648af0::t_40f67e3e088b38 25,69-102
+src/impl/transform/pca_transformer.h
+  s_7bcc5739648af0::t_c1a1bdbaeb7fcd 17,59-61
+src/impl/transform/random_orthogonal_transformer.h
+  s_7bcc5739648af0::t_b5b6444e7b6d08 52-56
+src/impl/transform/vector_transformer.h
+  s_7bcc5739648af0::t_8ed9a9c8dfd300 86-91
+src/index/index_impl.h
+  s_7bcc5739648af0::t_a19898ac44b33c 701-710
+src/inner_string_params.h
+  s_7bcc5739648af0::t_d039a09424f39a 53,61,71-79,208-209,225
+src/io/backend/block_memory_backend.h
+  s_7bcc5739648af0::t_6053068ad4ac62 59-64,68-69,79-80,234-235,248,272-283,312,314-315,319,323,330,332-333
+src/io/backend/mmap_region_test.cpp
+  s_7bcc5739648af0::t_1c7d6aeee61126 1-195
+src/io/cache/optional_page_cache_test.cpp
+  s_7bcc5739648af0::t_a3e1dd9186975c 696-1039
+src/io/core/byte_io.h
+  s_7bcc5739648af0::t_14ad6d9efca886 205-210
+src/io/core/read_lease_test.cpp
+  s_7bcc5739648af0::t_98dc42bad4571a 1-282
+src/io/memory_block_io/memory_block_io_test.cpp
+  s_7bcc5739648af0::t_9b3ea2cd396124 68-101
+src/io/reader_io/reader_io_contract_test.cpp
+  s_7bcc5739648af0::t_48ea2c4f9c0164 226-429
+src/io/user_defined_io/user_defined_io_test.cpp
+  s_7bcc5739648af0::t_1ba914f6164327 460-637
+src/layout/aligned_block_layout.h
+  s_7bcc5739648af0::t_186cd05e10bc64 29,41-42,44,139-144
+src/layout/fixed_layout.h
+  s_7bcc5739648af0::t_66cb254cc02f96 179-183
+src/lite/backend.h
+  s_7bcc5739648af0::t_7d9e3de633a9f6 140
+src/lite/index.cpp
+  s_7bcc5739648af0::t_de63526bacb9f2 318-322,337,381-383,399-401,413-415
+src/lite/persistent_index.cpp
+  s_7bcc5739648af0::t_4285d33c1cd667 1-524
+src/lite/persistent_index_test.cpp
+  s_7bcc5739648af0::t_293bdeccf60c19 1-519
+src/lite/rabitq_backend.cpp
+  s_7bcc5739648af0::t_18b5367ec3d828 30-31,34-36,234,237-238
+src/lite/rabitq_graph_state.h
+  s_7bcc5739648af0::t_2a20e882abf408 893-897
+src/lite/rabitq_snapshot.h
+  s_7bcc5739648af0::t_6b0bbf8929f4f3 192,224-229,330-333
+src/quantization/fp32_quantizer.cpp
+  s_7bcc5739648af0::t_d8131478275a95 23,27-60,101-105,162-175,234,236-244,283,303-317
+src/quantization/fp32_quantizer.h
+  s_7bcc5739648af0::t_47c65cc77a2e5d 50-55
+src/quantization/half_cosine_hold_molds_test.cpp
+  s_7bcc5739648af0::t_5e1cdc25340f4b 1-318
+src/quantization/multi_vector_computer.cpp
+  s_7bcc5739648af0::t_4a2cc5e44e3110 22,24,34-37,39,44-60
+src/quantization/multi_vector_computer.h
+  s_7bcc5739648af0::t_5d5ee8b744e51b 64-66,95-97
+src/quantization/product_quantization/pq_fastscan_quantizer.cpp
+  s_7bcc5739648af0::t_528b8674de8f59 24,102-127
+src/quantization/product_quantization/pq_fastscan_quantizer.h
+  s_7bcc5739648af0::t_4feef540d1f7d4 62-64
+src/quantization/product_quantization/pq_training_rows.h
+  s_7bcc5739648af0::t_898bd9e8d8225b 1-60
+src/quantization/product_quantization/pq_training_rows_test.cpp
+  s_7bcc5739648af0::t_4ea7356e95cbbb 1-252
+src/quantization/product_quantization/product_quantizer.cpp
+  s_7bcc5739648af0::t_29198a53a1daa9 22,98-123,178-181
+src/quantization/product_quantization/product_quantizer.h
+  s_7bcc5739648af0::t_b88de3a2ea11bb 58-60
+src/quantization/product_quantization/product_quantizer_test.cpp
+  s_7bcc5739648af0::t_58b942a23a68c9 18,96-109
+src/quantization/quantizer.h
+  s_7bcc5739648af0::t_4221c40a634674 27,50-95
+src/quantization/quantizer_adapter.cpp
+  s_7bcc5739648af0::t_e0a324e2a35f5b 20,47-56,91-96,98-125,195-216,218-225,278-280,282-313
+src/quantization/quantizer_adapter.h
+  s_7bcc5739648af0::t_6caafe70902d11 44-64
+src/quantization/quantizer_adapter_test.cpp
+  s_7bcc5739648af0::t_67037b4bc22b51 18-19,22,24,26,30,33,36,38,42-43,49-50,460-605
+src/quantization/rabitq_quantization/rabitq_half_training_test.cpp
+  s_7bcc5739648af0::t_c6a1b4a9d60b44 1-330
+src/quantization/rabitq_quantization/rabitq_quantizer.cpp
+  s_7bcc5739648af0::t_1d3d6a4cfad44e 30,37,325-332,343-434,852-853,864-865,873-874,880-885,931-932,1284-1305,1308-1311,1336-1337,3903-3949,3989-3990
+src/quantization/rabitq_quantization/rabitq_quantizer.h
+  s_7bcc5739648af0::t_cb89a2d9767bf7 48-60,81-83,107-137,146-148,160-162,173-175,202-205,247-250,258-263,273-276,346-348,389-391,419-422,477-479,515-518,603-605,617-620,622-624,638-639,648-650,671-675,677-678,686-687,700-702,710-711,718-720,774-776,778-780,845-858,904-906
+src/quantization/rabitq_quantization/rabitq_quantizer_test.cpp
+  s_7bcc5739648af0::t_d45128d43fae66 21,34-35,37,2265-3157
+src/quantization/rabitq_quantization/rabitq_training_rows_test.cpp
+  s_7bcc5739648af0::t_c707234a64150f 1-140
+src/quantization/saq_quantization/saq_quantizer.cpp
+  s_7bcc5739648af0::t_b01a1d83228f49 206-290
+src/quantization/saq_quantization/saq_quantizer.h
+  s_7bcc5739648af0::t_966e8182a6e2d2 64-75
+src/quantization/saq_quantization/saq_quantizer_test.cpp
+  s_7bcc5739648af0::t_fc7fa138980ca4 132-171,813-824
+src/quantization/scalar_quantization/fp16_quantizer_test.cpp
+  s_7bcc5739648af0::t_0ffbcc128049ac 22,94-113
+src/quantization/scalar_quantization/half_precision_quantizer.cpp
+  s_7bcc5739648af0::t_a9f1fd9286ef5f 18,22,131-142
+src/quantization/scalar_quantization/half_precision_quantizer.h
+  s_7bcc5739648af0::t_e72281afcbca3a 52-57
+src/quantization/scalar_quantization/scalar_quantization_trainer.cpp
+  s_7bcc5739648af0::t_d50dc93571b962 21,23,25,49-177
+src/quantization/scalar_quantization/scalar_quantization_trainer.h
+  s_7bcc5739648af0::t_985c2cae896df8 21,51-80
+src/quantization/scalar_quantization/scalar_quantizer.cpp
+  s_7bcc5739648af0::t_bfe997aeb5e122 78-114,219-229,277-327
+src/quantization/scalar_quantization/scalar_quantizer.h
+  s_7bcc5739648af0::t_42e32dc6fbb9a7 22,58-70,80-85,95-105
+src/quantization/scalar_quantization/scalar_quantizer_test.cpp
+  s_7bcc5739648af0::t_e9849dcaccd83d 18,210-259
+src/quantization/scalar_quantization/sq4_uniform_quantizer.cpp
+  s_7bcc5739648af0::t_0db13ceed39586 112-144
+src/quantization/scalar_quantization/sq4_uniform_quantizer.h
+  s_7bcc5739648af0::t_fd7f3dc6fff0e5 21,45-54
+src/quantization/scalar_quantization/sq8_uniform_quantizer.cpp
+  s_7bcc5739648af0::t_2dc518dcc18c2b 100-132
+src/quantization/scalar_quantization/sq8_uniform_quantizer.h
+  s_7bcc5739648af0::t_181adebc0a1ab9 21,42-51
+src/quantization/shape_only_training_rows_test.cpp
+  s_7bcc5739648af0::t_a19535525cb9c9 1-27
+src/quantization/sparse_quantization/sparse_quantizer.h
+  s_7bcc5739648af0::t_7f3c885c794219 360,368-369,386-387,416-417
+src/quantization/training_rows_pca_test.cpp
+  s_7bcc5739648af0::t_5fe2b91a5aab4a 1-284
+src/quantization/training_rows_saq_test.cpp
+  s_7bcc5739648af0::t_ff987151c27100 1-244
+src/quantization/training_rows_tq_test.cpp
+  s_7bcc5739648af0::t_e68a7ed0188057 1-182
+src/quantization/transform_quantization/transform_quantizer.h
+  s_7bcc5739648af0::t_ce79471b41360c 59-107
+src/query_context.h
+  s_7bcc5739648af0::t_cf6a4f0b05b893 50-52,184-186,253-256,316-319
+src/search_metrics_names.h
+  s_7bcc5739648af0::t_63737b7c2f786f 21-24
+src/search_metrics_test.cpp
+  s_7bcc5739648af0::t_222bb96a98216e 75-90
+src/simd/CMakeLists.txt
+  s_7bcc5739648af0::t_576d977fb1a106 17,32-33,50,55,61,66-79,81,89,93-94,96,103-127,143,147-163,193-195,197-199,203-205,220-225,238-240,244-246,256-261
+src/simd/amx.cpp
+  s_7bcc5739648af0::t_2e6d337f42bcaa 30-33,61-95,237-238,240-241,245,304,315,317,320,649-650,653,693-694
+src/simd/avx.cpp
+  s_7bcc5739648af0::t_eb62ef7526f040 401-481,687-709,756,779,909-913
+src/simd/avx2.cpp
+  s_7bcc5739648af0::t_7afa3cb14e92af 169-171,222-224,240-242,253-257,265-267,275-290,527-531,712-716,775-840,882-886,1045-1049,1053,2347-2351
+src/simd/avx512.cpp
+  s_7bcc5739648af0::t_ce084ef44d960c 26,33-34,44-55,213-292,339,341,348,355,568,570,578,585,620-689,704-731,774,776,784,792,928-946,2174-2208
+src/simd/fp16_simd.cpp
+  s_7bcc5739648af0::t_109e44ed34a56a 21-50
+src/simd/fp16_simd_test.cpp
+  s_7bcc5739648af0::t_c38c509cba617b 58,62,66,92-115,138,141,155,158
+src/simd/fp32_simd.cpp
+  s_7bcc5739648af0::t_d8b78a5c68d1af 18-19,35-83
+src/simd/fp32_simd_test.cpp
+  s_7bcc5739648af0::t_4b822d44404605 19-20,22-23,122-123,135,371-470
+src/simd/kernels/rabitq_binary.h
+  s_7bcc5739648af0::t_44f810da8532ae 1-120
+src/simd/kernels/rabitq_compute.h
+  s_7bcc5739648af0::t_71a51d3c593f1c 44-48,95-99
+src/simd/kernels/rabitq_pack_128.h
+  s_7bcc5739648af0::t_337eebc0308fb4 1-525
+src/simd/kernels/rabitq_residual4.h
+  s_7bcc5739648af0::t_1e4d9b3723fbe8 1-113
+src/simd/kernels/rabitq_small_bitplanes.h
+  s_7bcc5739648af0::t_8977664b09cece 1-165
+src/simd/kernels/sq8_compute.h
+  s_7bcc5739648af0::t_6899869d75f641 18,93-107,134-137,152-237,314-317
+src/simd/kernels/sq8_uniform_compute.h
+  s_7bcc5739648af0::t_04784bebbd3944 61-136
+src/simd/mci_hash_simd.h
+  s_7bcc5739648af0::t_23ede5ddb8b316 21-22,37-41
+src/simd/mci_hash_simd_test.cpp
+  s_7bcc5739648af0::t_d519da170bcf4e 1-32
+src/simd/neon.cpp
+  s_7bcc5739648af0::t_7ed430392219a1 21-22,30-31,36-39,163-181,347-371,473-538,573-595,772-804,812-817,1012-1075,1194-1210,1212-1303,1315-1321,1324-1384,1393-1396,1399,1407-1413,1415,1512-1540,1542,1559-1568,1570,1588-1605,1620,1839-1921
+src/simd/normalize_test.cpp
+  s_7bcc5739648af0::t_781792ab4c387b 24-42,57-58
+src/simd/pipnn_filter.h
+  s_7bcc5739648af0::t_07a2440a97e434 1-40
+src/simd/pipnn_half_simd.cpp
+  s_7bcc5739648af0::t_7e795bf6a4d320 45-49
+src/simd/pipnn_half_simd.h
+  s_7bcc5739648af0::t_2ee5f82b6c77d0 62-65
+src/simd/pipnn_half_simd_test.cpp
+  s_7bcc5739648af0::t_a53084d07f683f 81-89,118-122,125
+src/simd/pipnn_ip_tile.h
+  s_7bcc5739648af0::t_0840ac4fa65220 1-28
+src/simd/pipnn_sq8_avx2.cpp
+  s_7bcc5739648af0::t_136f898b3430e0 1-666
+src/simd/pipnn_sq8_avx512.cpp
+  s_7bcc5739648af0::t_e380e0c1179706 1-650
+src/simd/pipnn_sq8_avx512_vnni.cpp
+  s_7bcc5739648af0::t_eaeef6ee737bc3 1-1768
+src/simd/pipnn_sq8_avx_vnni.cpp
+  s_7bcc5739648af0::t_df7a9c8a0c8199 1-119
+src/simd/pipnn_sq8_common.h
+  s_7bcc5739648af0::t_fdf56a2ab3421f 1-1243
+src/simd/pipnn_sq8_neon.cpp
+  s_7bcc5739648af0::t_ae4ba445503604 1-196
+src/simd/pipnn_sq8_neon_dotprod.cpp
+  s_7bcc5739648af0::t_c85b3a467848fd 1-99
+src/simd/pipnn_sq8_scalar.cpp
+  s_7bcc5739648af0::t_be283aac87a07b 1-367
+src/simd/pipnn_sq8_simd.cpp
+  s_7bcc5739648af0::t_bc91f1b4630ae5 1-593
+src/simd/pipnn_sq8_simd.h
+  s_7bcc5739648af0::t_65969c813dceb2 1-477
+src/simd/pipnn_sq8_simd_test.cpp
+  s_7bcc5739648af0::t_e127511abdfded 1-1370
+src/simd/pqfs_simd_test.cpp
+  s_7bcc5739648af0::t_a0a8f5c3a9e14d 150-167
+src/simd/rabitq_binary_parity_test.cpp
+  s_7bcc5739648af0::t_2797f4ed2075a9 1-137
+src/simd/rabitq_simd.cpp
+  s_7bcc5739648af0::t_7a6d40c1fda25d 30,33,35,37-47,49-51,53,63,65-75,77-79,81,88,90-95,97-104,106,113,115,117-119,121-131,135-170,174,177,179,181-191,193-195,197,204,207,209,211-216,218-220,222-227,233-240,244,247,249,252,254,257,259,261,263-265,267,274,277,279,282,284,287,289,291,293-295,297,307,310,312,314,316-318,320-330,344,347,349,351-361,363-365,367,375,378,380,382-392,394-396,398,407,410,412,414-419,421-423,425-430,438,441,443,445-450,452-454,456-461,470,473,475,477-482,484-486,488-493,501,504,506,508,510-512,514-524,533,536,538,540-545,547-549,551-556,564,567,569,571-581,583-585,587,595,598,600,602,604-606,608-618,627,630,632,634-644,646-648,650,659,662,664,667,669,672,674,676,678-680,682,687
+src/simd/rabitq_simd.h
+  s_7bcc5739648af0::t_52edf299173d42 24-27,48-51,205-207,384-386,390-404,458-514,562-640,844-889,956-1025,1095-1207
+src/simd/rabitq_simd_test.cpp
+  s_7bcc5739648af0::t_98ca2732dfb8aa 18,21,144-146,299-304,320-321,326-327,492-495,537,558-559,569-574,655-663,714-722,728-736,801-827,904-930,1060-1086,1168-1178,1180-1202,1205-1206,1363,1460-1474,1489-1503,1550-1567,1663-1715,2140-2149,2229-2233,2250-2278
+src/simd/simd.cpp
+  s_7bcc5739648af0::t_ddb3a87870d587 26,35,44,53-58,73-80,94-98
+src/simd/simd_status.cpp
+  s_7bcc5739648af0::t_aff295e01d5716 45-48,78-79
+src/simd/simd_status.h
+  s_7bcc5739648af0::t_92e71a0938d323 30,35,37,45,50,52,69-94,104,108-112,119,154-155,169-183,193,206-207,224-228,257-261,282-286,292-296
+src/simd/sparse_accumulate_simd_test.cpp
+  s_7bcc5739648af0::t_30195b332f27cc 47-49,62-63,93-96,103-106,113-116,139-175
+src/simd/sq8_simd.cpp
+  s_7bcc5739648af0::t_edbaab6e04877c 23-103,107-126
+src/simd/sq8_simd.h
+  s_7bcc5739648af0::t_78a2da1a8cfaae 75-152
+src/simd/sq8_simd_test.cpp
+  s_7bcc5739648af0::t_a48114925f22d3 18,20,140-287,328-403
+src/simd/sq8_uniform_simd_test.cpp
+  s_7bcc5739648af0::t_ada086c54dbb02 133-134,137,184-258
+src/simd/sse.cpp
+  s_7bcc5739648af0::t_54c7a1ca122b18 24,31-33,38-41,289-292,294,299-302,304,313-340,391-456,603-607,611-695,701-703,718-721,724-828,840-846,849-929,938-941,944,952-958,960,1043-1076,1078,1123-1142,1157,1196-1218
+src/simd/sve.cpp
+  s_7bcc5739648af0::t_c77b244eb8a909 27-28,32,47-53,222-241,285-288,339-342,528-532,538-539,568-572,578-579,602-626,701-805,891-910,961,1021-1022,1093,1168,1241-1265,1267-1272,1300-1303,1389-1563,1573-1576,1579,1588-1590,1593,1601-1603,1605-1869,1874-1883,1885,1890-1900,1902-1989,1999-2009,2012,2055-2116,2198-2200,2231,2245-2254,2339-2359,2361,2370-2373,2376,2381-2395,2397,2415-2464,2479,2674-2747,2750-2754,2758-2762,2767-2771,2775-2779,2784-2788,2792-2796,2801-2805,2809-2813
+src/simd/traits/simd_traits_sse.h
+  s_7bcc5739648af0::t_53c0115e2188d0 233-259
+src/utils/cpu_relax.h
+  s_7bcc5739648af0::t_0dcd0d1a28b287 1-34
+src/utils/float_utils.h
+  s_7bcc5739648af0::t_636c27dc9c058e 19,23-35
+src/utils/multi_vector_input.h
+  s_7bcc5739648af0::t_a5194825030c60 1-67
+src/utils/prefetch.cpp
+  s_7bcc5739648af0::t_dc8e1c09e1c724 17-19,31-59,62-69
+src/utils/prefetch_test.cpp
+  s_7bcc5739648af0::t_3e500b0f3f0d88 28-37
+src/utils/training_rows.h
+  s_7bcc5739648af0::t_146cb6234db00d 1-185
+src/utils/visited_list.h
+  s_7bcc5739648af0::t_44197ffbbb78c8 74
+src/vsag.cpp
+  s_7bcc5739648af0::t_ec687cd177c1dd 134-140,161,166,168,170
+src/vsag_c_api.cpp
+  s_7bcc5739648af0::t_508280f9ea4bd9 42,44
+src/vsag_c_api_internal.h
+  s_7bcc5739648af0::t_fd5b5c66769370 1-186
+src/vsag_c_api_test.cpp
+  s_7bcc5739648af0::t_c99bda92966e8b 15-16,960-1291
+tests/c_client/vsag_c_client.c
+  s_7bcc5739648af0::t_9316653b16b9c5 1-268
+tests/fixtures/framework/daily_test_plan.h
+  s_7bcc5739648af0::t_6f2bc9260974a9 9,11,46-63,66,68,72,75,79-85,91
+tests/fixtures/framework/test_dataset.cpp
+  s_7bcc5739648af0::t_8bb3430f82255f 468-530
+tests/fixtures/framework/test_dataset.h
+  s_7bcc5739648af0::t_5c1b0d010d3518 75-81
+tests/node/test_distance_by_id.js
+  s_7bcc5739648af0::t_04e6ff6339aa19 23-37,44,71
+tests/python/test_c_api_header.py
+  s_7bcc5739648af0::t_c36e324967943a 1-33
+tests/python/test_distance_by_id.py
+  s_7bcc5739648af0::t_543ade13da54b5 53-54,59
+tests/python/test_eval.py
+  s_7bcc5739648af0::t_2f530a0740eb27 1-326
+tests/python/test_index_operations.py
+  s_7bcc5739648af0::t_f3c91b574e1aca 17,19,679-969
+tests/python/test_openmp_coexistence.py
+  s_7bcc5739648af0::t_d915906da81045 22,37,71-79,92-93
+tests/scripts/check_struct_names_test.py
+  s_7bcc5739648af0::t_e35b058ada4d38 46-47
+tests/scripts/ci_emergency_override.test.cjs
+  s_7bcc5739648af0::t_cbbee12cf77de0 1-283
+tests/scripts/ci_pr_approval.test.cjs
+  s_7bcc5739648af0::t_25a19342e55ad7 1-1633
+tests/scripts/ci_runner_route.test.cjs
+  s_7bcc5739648af0::t_7e44127672f57b 44-54,98-119,149,154-157,171-194,198-204,207,226,321
+tests/scripts/ci_team_slot.test.cjs
+  s_7bcc5739648af0::t_e8f61008e6b367 1-311
+tests/scripts/hosted_cache_policy.test.cjs
+  s_7bcc5739648af0::t_275ec244bb7559 1-76
+tests/scripts/simd_coverage_test.py
+  s_7bcc5739648af0::t_1e3b3adface1ba 114,116,118,121,124-175
+tests/scripts/test_asan_artifact_workflow.py
+  s_7bcc5739648af0::t_7ac2321904f92d 2,23-24,271-343
+tests/scripts/test_build_benchmark_workflow.py
+  s_7bcc5739648af0::t_74199d2b4fbceb 16,22,60,127,167-169,178
+tests/scripts/test_check_wheel_libs.py
+  s_7bcc5739648af0::t_ed458aca1ad4fd 1-106
+tests/scripts/test_checks_policy.py
+  s_7bcc5739648af0::t_f2082e7aea0fa6 42,45-52,95,114-117,126-130,172-173,175-178,291,293-304,306,308-310,317,319,374,376-384,386-388,395,414-440
+tests/scripts/test_daily_extra.py
+  s_7bcc5739648af0::t_6405d84de0dcab 1-359
+tests/scripts/test_daily_parameters.py
+  s_7bcc5739648af0::t_f3959f30151be2 1-125
+tests/scripts/test_daily_plan.py
+  s_7bcc5739648af0::t_3daf3dfb9ceb98 7,12,26-43,45-115,127-240,507,653-659,666,668-721,744,786-961,1003-1419
+tests/scripts/test_daily_workflow.py
+  s_7bcc5739648af0::t_27fe4277e275d1 4,7,11,13,17-23,27-119,136-160,166-167,172-193,195,198-200,230-231,238,240-241,265-267,269-274,282
+tests/scripts/test_dependency_workflows.py
+  s_7bcc5739648af0::t_f831d74f188192 63-72,75,84-87,284-302,334,456-460,463,474-485,512-516,733
+tests/scripts/test_local_build_wheel.py
+  s_7bcc5739648af0::t_cb0d424bf8b295 1-114
+tests/scripts/test_macos_openmp.py
+  s_7bcc5739648af0::t_e1d30d2629cea8 1-121
+tests/scripts/test_macos_wheel_audit.py
+  s_7bcc5739648af0::t_56bf1bb9b94f13 1-121
+tests/scripts/test_main_ci.py
+  s_7bcc5739648af0::t_4dda94898cda66 73,77-79,82,84,86,88,90,92,107,137-138,142-144,165
+tests/scripts/test_nightly_coverage_badge.py
+  s_7bcc5739648af0::t_70ef09a1184b7f 1-112
+tests/scripts/test_prepare_query_split.py
+  s_7bcc5739648af0::t_4f0c5616292cd4 1-220
+tests/scripts/test_publish_github.py
+  s_7bcc5739648af0::t_1f40cde8fb44cd 1-887
+tests/scripts/test_publish_index.py
+  s_7bcc5739648af0::t_00624fe385147d 1-536
+tests/scripts/test_python_ci.py
+  s_7bcc5739648af0::t_58d05182972366 1-589
+tests/scripts/test_python_license.py
+  s_7bcc5739648af0::t_78e87e3f5f2d5c 4-8,10,17-49
+tests/scripts/test_release_c_archive.py
+  s_7bcc5739648af0::t_7b80b304b008f4 1-375
+tests/scripts/test_release_candidate.py
+  s_7bcc5739648af0::t_3a3536689ec3f8 1-391
+tests/scripts/test_release_cxx_archives.py
+  s_7bcc5739648af0::t_000e6013a2b9ec 1-588
+tests/scripts/test_release_dev.py
+  s_7bcc5739648af0::t_44eff8dd85c80b 1-322
+tests/scripts/test_release_gates.py
+  s_7bcc5739648af0::t_54149dbc1034c9 1-402
+tests/scripts/test_release_manifest.py
+  s_7bcc5739648af0::t_e3df14a6231901 1-263
+tests/scripts/test_release_publish.py
+  s_7bcc5739648af0::t_faff2d24627796 1-501
+tests/scripts/test_release_seal.py
+  s_7bcc5739648af0::t_0ff1cc5c7df08f 1-306
+tests/scripts/test_release_wheels.py
+  s_7bcc5739648af0::t_7dad8c1a4761ff 1-604
+tests/scripts/test_simd_check_selection.py
+  s_7bcc5739648af0::t_b53467e5f0e83d 1-242
+tests/scripts/test_team_test_shards.py
+  s_7bcc5739648af0::t_6a8c6dcf6e8e34 169-198
+tests/scripts/test_team_timing.py
+  s_7bcc5739648af0::t_7104e35db66ab0 199-202
+tests/scripts/test_team_workflow.py
+  s_7bcc5739648af0::t_5172488db4759c 145-146,243,313,348,461-470,510,543
+tests/scripts/test_toolchain_compatibility.py
+  s_7bcc5739648af0::t_c1265c3f8bc170 195,200,218-282
+tests/scripts/test_workflow_entries.py
+  s_7bcc5739648af0::t_32dfde76cf3e13 5-8,19,38,40,56-214,216-217,233-235,241-254,256,258-260,295,298,301,303,307,318,342-438,447-590,631,641,650-651,654-655,685-781
+tests/test_brute_force.cpp
+  s_7bcc5739648af0::t_0581f3bb034cd4 1048,2071-2074,2109-2110,2141-2146
+tests/test_fp16_bf16.cpp
+  s_7bcc5739648af0::t_d5b888aa51ed08 225,227-232
+tests/test_hgraph.cpp
+  s_7bcc5739648af0::t_63594a6126fbac 21,28,36,68,240-247,254-265,267,270-275,291-292,301-312,327-343,353-361,366,436-486,488,537-541,639-640,706-892,932-939,943,1775,1783,1791-1839,1842-1870,1874-1952,1954-1956,1958,1961-1964,1966-1972,1975-2001,2037,2041,2044,2052,2121-2164,2210-2211,3401-3465,3817,3853-3857,3906-3917,4150-4152,4368-4420,4436,4461-4462,4464-4470,4474-4476,4481-4490,4502-4503,4669-4671,4716-4718,4986-4987,5109-5111,5252-5254,5533-5538,5786-5788,5803-5811,5813-5818,5820-5821,5823,5825-5826,5828-5830,5832,5834,5840-5842,7087-7089,7393-7394,7398-7401,7688-8090
+tests/test_index.h
+  s_7bcc5739648af0::t_0c173bd94d4079 24,89-90,100,169-170,192-193,215-216,243-245,285-286
+tests/test_index/test_index_build.cpp
+  s_7bcc5739648af0::t_51065713bb5337 191,197-199,203-208,212,217-221,223-224,228
+tests/test_index/test_index_calc.cpp
+  s_7bcc5739648af0::t_4ef1d1aba91449 27-36,97-113,165-167,169-230,254,257-259,279-312,344-345,380-381,384-386,394-395,399-418,482-486
+tests/test_index/test_index_common.h
+  s_7bcc5739648af0::t_ce1d82f7ba1f51 20
+tests/test_index/test_index_concurrent.cpp
+  s_7bcc5739648af0::t_f73b08b315543b 142-144,186-187,205
+tests/test_index/test_index_search.cpp
+  s_7bcc5739648af0::t_ad969afae36f6b 64-66,91-92,111,200,273-275,335-337,359-361,425-426
+tests/test_index/test_index_serialize.cpp
+  s_7bcc5739648af0::t_55bbfc1cecefe0 25,70,109,152
+tests/test_index/test_index_update.cpp
+  s_7bcc5739648af0::t_c7498ce7243678 24
+tests/test_ivf.cpp
+  s_7bcc5739648af0::t_a90f87b203424b 23,1557-1558,1561,2786,2824-2828,3060,3074-3077,4166-4169,4425-4427,4439-4468,4558-4901
+tests/test_pipnn_build_cache.cpp
+  s_7bcc5739648af0::t_a45d46e3447c11 1-521
+tests/test_pyramid.cpp
+  s_7bcc5739648af0::t_2b8e80fe33edeb 808,4045-4048,4235-4237
+tests/test_pyramid_fp16_poc.cpp
+  s_7bcc5739648af0::t_b7480fe1787c58 294-299,398-453,525-535,654-657,750-846
+tests/test_simq.cpp
+  s_7bcc5739648af0::t_4045f384a28e1a 69,786-787,810,813-818,826-828,983-985,1009-1012,1014-1015,1020-1022,1045,1144-1155,1159-1160,1165-1166,1168,1285-1303,1638,1792-1932
+tests/test_sindi.cpp
+  s_7bcc5739648af0::t_7ad3fb7173823e 541,890
+tests/test_warp.cpp
+  s_7bcc5739648af0::t_7af29baacfc826 18,20,23-25,40,322-534
+tools/autotune/autotune.cpp
+  s_7bcc5739648af0::t_95b58e63e20e7e 17-18
+tools/eval/CMakeLists.txt
+  s_7bcc5739648af0::t_b7487f9740bef8 17-18,20,24-25,47,51,60-61,74-87
+tools/eval/README.md
+  s_7bcc5739648af0::t_19ff83addf77b4 22-23
+tools/eval/README_zh.md
+  s_7bcc5739648af0::t_1235e0e078bdf3 10-11
+tools/eval/case/eval_case.h
+  s_7bcc5739648af0::t_30585de77956c6 18-20,23,53,55,88,118-119
+tools/eval/case/search_eval_case.cpp
+  s_7bcc5739648af0::t_1ca5391419f0b4 33,115,145-150,342,492-493,513-514,522-524,551-553
+tools/eval/case/search_eval_case.h
+  s_7bcc5739648af0::t_b0f84cd72cb120 103
+tools/eval/common.h
+  s_7bcc5739648af0::t_8989010fcad36b 22,25,27
+tools/eval/eval_config.cpp
+  s_7bcc5739648af0::t_850ba642f0aaed 15,17-19,23,25-28,30-41,45-48,50-52,54-55,57-60,62-66,68-74,76-78,80-86,88-91,93-132,135-156,161-171
+tools/eval/eval_config.h
+  s_7bcc5739648af0::t_4f7ff1dd1084bb 18-29,33-34,37-41,51-59,85
+tools/eval/eval_config_loader.cpp
+  s_7bcc5739648af0::t_caddf1be364fab 1-246
+tools/eval/eval_constants.h
+  s_7bcc5739648af0::t_b0510fd06c4abf 1-27
+tools/eval/eval_core_sources.cmake
+  s_7bcc5739648af0::t_82ab7b4d3d6d9a 1-30
+tools/eval/eval_dataset.cpp
+  s_7bcc5739648af0::t_2ce87118743e04 19,24,26-29,32-35,38,41-43,46-54,56
+tools/eval/eval_dataset.h
+  s_7bcc5739648af0::t_36f1d9068bc3c9 18,20,24,44-45,49-56
+tools/eval/eval_dataset_hdf5.cpp
+  s_7bcc5739648af0::t_4e1d8eb7d2e95b 1-1160
+tools/eval/eval_dataset_test.cpp
+  s_7bcc5739648af0::t_34062512aafe70 29,33,576,605,611-613,620-683
+tools/eval/eval_template.yaml
+  s_7bcc5739648af0::t_fd85dfb224bb30 24
+tools/eval/evaluator.cpp
+  s_7bcc5739648af0::t_c8b22211cf6d3c 72
+tools/eval/exporter/formatter_lineproto.h
+  s_7bcc5739648af0::t_7410e93e118b8b 18,23
+tools/eval/main.cpp
+  s_7bcc5739648af0::t_c90d437a63331c 50
+tools/eval/monitor/http_server_monitor.h
+  s_7bcc5739648af0::t_79f3abbf1be674 29,33,38,61,67,71,74
+tools/eval/monitor/progress_listener.h
+  s_7bcc5739648af0::t_157184f9c9e2c1 1-42
+tools/eval/monitor/recall_monitor.cpp
+  s_7bcc5739648af0::t_2b87a236b032fe 64-69,88-102
+tools/eval/monitor/recall_monitor.h
+  s_7bcc5739648af0::t_718c2f00e9dc2a 18,25-27,37-38,63
+tools/eval/prepare_query_split.py
+  s_7bcc5739648af0::t_9ea0b369bccb2e 1-165
+tools/eval/query_coverage_test.cpp
+  s_7bcc5739648af0::t_33428a485da057 1-201
+tools/eval/vsag_eval_c_api.cpp
+  s_7bcc5739648af0::t_8cecbd44b3d61b 1-173
+tools/eval/vsag_eval_c_api_test.cpp
+  s_7bcc5739648af0::t_10e6dc2a974acb 1-273
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0c62ea7ff20083fc1a233720d5156e40dfc972cc",
+  "prompts": {},
+  "sessions": {
+    "s_108ff8d75449a5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25a71-8f1a-7f11-af01-35cfbc2eca1d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "明轲 <lzh533563@antgroup.com>"
+    },
+    "s_7bcc5739648af0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f1a7-d1cd-7b81-b301-2552b0aea965",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "明轲 <lzh533563@antgroup.com>"
+    }
+  }
+}
