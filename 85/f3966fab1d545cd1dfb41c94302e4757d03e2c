@@ -1,0 +1,19 @@
+benchs/conse/grid40k.cpp
+  s_82a65133521172::t_3caecd15ba0ee1 1-1841
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "85f3966fab1d545cd1dfb41c94302e4757d03e2c",
+  "prompts": {},
+  "sessions": {
+    "s_82a65133521172": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24e45-36e7-7921-b83e-729d78d56783",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "明轲 <lzh533563@antgroup.com>"
+    }
+  }
+}
