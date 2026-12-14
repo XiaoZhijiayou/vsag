@@ -1,0 +1,31 @@
+src/algorithm/hgraph/hgraph.cpp
+  s_82a65133521172::t_a7457021fc82ce 33,689-692,696-706
+src/algorithm/hgraph/hgraph.h
+  s_82a65133521172::t_a73760139aa028 693-695
+src/algorithm/hgraph/hgraph_add_test.cpp
+  s_82a65133521172::t_58662b11aa1313 194-222
+src/algorithm/hgraph/hgraph_serialize.cpp
+  s_82a65133521172::t_27fb82be973565 1346-1348
+src/datacell/sparse_duplicate_tracker.cpp
+  s_82a65133521172::t_8acdd46a070787 18-19,105-127,131,150,169,187,210,239
+src/datacell/sparse_duplicate_tracker.h
+  s_82a65133521172::t_2bf95db4d92cb8 17,30-33,58-63,69
+src/datacell/sparse_duplicate_tracker_test.cpp
+  s_82a65133521172::t_399b457bda1316 19,21,135-172
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "826d0fef4b558068e6262bb909f3fb9f8274218e",
+  "prompts": {},
+  "sessions": {
+    "s_82a65133521172": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24e45-36e7-7921-b83e-729d78d56783",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "明轲 <lzh533563@antgroup.com>"
+    }
+  }
+}
