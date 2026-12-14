@@ -15,6 +15,8 @@
 #include "sparse_duplicate_tracker.h"
 
 #include <algorithm>
+#include <mutex>
+#include <stdexcept>
 
 namespace vsag {
 
@@ -101,8 +103,32 @@ SparseDuplicateTracker::SparseDuplicateTracker(Allocator* allocator)
 }
 
 void
+SparseDuplicateTracker::SetImmutable() {
+    // Drain writers before publishing the final contents of next_ids_ to readers.
+    std::scoped_lock lock(mutex_);
+    immutable_.store(true, std::memory_order_release);
+}
+
+auto
+SparseDuplicateTracker::acquire_read_lock() const -> std::shared_lock<std::shared_mutex> {
+    if (immutable_.load(std::memory_order_acquire)) {
+        return {};
+    }
+    return std::shared_lock<std::shared_mutex>(mutex_);
+}
+
+void
+SparseDuplicateTracker::check_writable() const {
+    // All writers check under the same exclusive lock as SetImmutable().
+    if (immutable_.load(std::memory_order_relaxed)) {
+        throw std::logic_error("Cannot modify an immutable sparse duplicate tracker");
+    }
+}
+
+void
 SparseDuplicateTracker::SetDuplicateId(InnerIdType group_id, InnerIdType duplicate_id) {
     std::scoped_lock lock(mutex_);
+    check_writable();
 
     if (group_id == duplicate_id || next_ids_.count(duplicate_id) > 0) {
         return;
@@ -121,7 +147,7 @@ SparseDuplicateTracker::SetDuplicateId(InnerIdType group_id, InnerIdType duplica
 
 auto
 SparseDuplicateTracker::GetDuplicateIds(InnerIdType id) const -> std::vector<InnerIdType> {
-    std::shared_lock lock(mutex_);
+    auto lock = acquire_read_lock();
 
     auto iter = next_ids_.find(id);
     if (iter == next_ids_.end()) {
@@ -140,7 +166,7 @@ SparseDuplicateTracker::GetDuplicateIds(InnerIdType id) const -> std::vector<Inn
 
 auto
 SparseDuplicateTracker::GetGroupId(InnerIdType id) const -> InnerIdType {
-    std::shared_lock lock(mutex_);
+    auto lock = acquire_read_lock();
 
     auto iter = next_ids_.find(id);
     if (iter == next_ids_.end()) {
@@ -158,7 +184,7 @@ SparseDuplicateTracker::GetGroupId(InnerIdType id) const -> InnerIdType {
 
 void
 SparseDuplicateTracker::Serialize(StreamWriter& writer) const {
-    std::shared_lock lock(mutex_);
+    auto lock = acquire_read_lock();
 
     StreamWriter::WriteObj(writer, duplicate_count_);
 
@@ -181,6 +207,7 @@ SparseDuplicateTracker::Serialize(StreamWriter& writer) const {
 void
 SparseDuplicateTracker::Deserialize(StreamReader& reader) {
     std::scoped_lock lock(mutex_);
+    check_writable();
 
     if (has_deserialized_) {
         return;
@@ -209,6 +236,7 @@ SparseDuplicateTracker::Deserialize(StreamReader& reader) {
 void
 SparseDuplicateTracker::DeserializeFromLegacyFormat(StreamReader& reader, size_t total_size) {
     std::scoped_lock lock(mutex_);
+    check_writable();
 
     (void)total_size;
 

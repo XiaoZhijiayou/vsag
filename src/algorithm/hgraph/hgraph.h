@@ -690,6 +690,9 @@ private:
     void
     serialize_label_info(StreamWriter& writer) const;
 
+    void
+    freeze_duplicate_tracker();
+
     /// shared post-deserialization steps (dedup validation, memory accounting)
     void
     finish_deserialize();

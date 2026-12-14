@@ -191,6 +191,35 @@ TEST_CASE("HGraph non-fused SetImmutable does not require a fused searcher",
     REQUIRE(result.value()->GetIds()[0] == ids[0]);
 }
 
+TEST_CASE("Compressed HGraph can be frozen before or after loading duplicate groups",
+          "[ut][hgraph][immutable][duplicate]") {
+    constexpr int64_t dim = 8;
+    auto common_param = MakeCommonParam(dim);
+    auto params = MakeFp32HGraphJson(false);
+    params["graph_storage_type"].SetString("compressed");
+    auto source = MakeHGraphIndex(params, common_param);
+    std::vector<float> vectors(3 * dim, 0.0F);
+    vectors[2 * dim] = 1.0F;
+    std::vector<int64_t> ids{10, 20, 30};
+    REQUIRE(source->Build(MakeFloatDataset(vectors, ids, dim, 3)).has_value());
+    auto binary = source->Serialize();
+    REQUIRE(binary.has_value());
+    for (bool freeze_first : {true, false}) {
+        auto index = MakeHGraphIndex(params, common_param);
+        if (freeze_first) {
+            REQUIRE(index->SetImmutable().has_value());
+        }
+        REQUIRE(index->Deserialize(binary.value()).has_value());
+        REQUIRE(index->SetImmutable().has_value());
+        auto result = index->KnnSearch(MakeFloatQuery(vectors, dim), 2, kBruteForceSearchParams);
+        REQUIRE(result.has_value());
+        REQUIRE(result.value()->GetDim() == 2);
+        const auto* labels = result.value()->GetIds();
+        REQUIRE(std::min(labels[0], labels[1]) == 10);
+        REQUIRE(std::max(labels[0], labels[1]) == 20);
+    }
+}
+
 TEST_CASE("HGraph exact duplicate fallback supports every dense data type",
           "[ut][hgraph][duplicate][data_type]") {
     constexpr int64_t dim = 8;

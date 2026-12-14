@@ -14,6 +14,7 @@
 
 #pragma once
 
+#include <atomic>
 #include <shared_mutex>
 
 #include "duplicate_interface.h"
@@ -25,6 +26,10 @@ namespace vsag {
 class SparseDuplicateTracker : public DuplicateInterface {
 public:
     explicit SparseDuplicateTracker(Allocator* allocator);
+
+    // One-way transition after the graph has been built or loaded.
+    void
+    SetImmutable();
 
     void
     SetDuplicateId(InnerIdType group_id, InnerIdType duplicate_id) override;
@@ -50,11 +55,18 @@ public:
     }
 
 private:
+    [[nodiscard]] auto
+    acquire_read_lock() const -> std::shared_lock<std::shared_mutex>;
+
+    void
+    check_writable() const;
+
     Allocator* allocator_;
     UnorderedMap<InnerIdType, InnerIdType> next_ids_;
     mutable std::shared_mutex mutex_;
     size_t duplicate_count_{0};
     bool has_deserialized_{false};
+    std::atomic<bool> immutable_{false};
 };
 
 }  // namespace vsag

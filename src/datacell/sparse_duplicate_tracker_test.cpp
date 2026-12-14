@@ -16,7 +16,9 @@
 
 #include <algorithm>
 #include <catch2/catch_test_macros.hpp>
+#include <future>
 #include <sstream>
+#include <stdexcept>
 
 #include "impl/allocator/default_allocator.h"
 #include "unittest.h"
@@ -129,4 +131,42 @@ TEST_CASE("SparseDuplicateTracker deserializes legacy format", "[ut][SparseDupli
     REQUIRE(tracker.GetGroupId(0) == 0);
     REQUIRE(tracker.GetGroupId(2) == 0);
     REQUIRE(tracker.GetGroupId(5) == 4);
+}
+
+TEST_CASE("Frozen sparse duplicate groups allow concurrent reads", "[ut][SparseDuplicateTracker]") {
+    auto allocator = std::make_shared<DefaultAllocator>();
+    SparseDuplicateTracker tracker(allocator.get());
+    tracker.SetDuplicateId(2, 4);
+    tracker.SetDuplicateId(2, 6);
+    const auto expected = tracker.GetDuplicateIds(4);
+    tracker.SetImmutable();
+    tracker.SetImmutable();
+
+    std::vector<std::future<bool>> readers;
+    for (int i = 0; i < 8; ++i) {
+        readers.emplace_back(std::async(std::launch::async, [&] {
+            for (int j = 0; j < 1000; ++j) {
+                if (tracker.GetDuplicateIds(4) != expected || tracker.GetGroupId(6) != 2 ||
+                    !tracker.GetDuplicateIds(9).empty()) {
+                    return false;
+                }
+            }
+            return true;
+        }));
+    }
+    REQUIRE_THROWS_AS(tracker.SetDuplicateId(2, 8), std::logic_error);
+    std::stringstream ss;
+    IOStreamWriter writer(ss);
+    tracker.Serialize(writer);
+    IOStreamReader reader(ss);
+    REQUIRE_THROWS_AS(tracker.Deserialize(reader), std::logic_error);
+    REQUIRE_THROWS_AS(tracker.DeserializeFromLegacyFormat(reader, 0), std::logic_error);
+    for (auto& r : readers) {
+        REQUIRE(r.get());
+    }
+    SparseDuplicateTracker restored(allocator.get());
+    restored.Deserialize(reader);
+    REQUIRE(sorted_duplicates(restored.GetDuplicateIds(4)) == std::vector<InnerIdType>{2, 6});
+    restored.SetDuplicateId(2, 8);
+    REQUIRE(restored.GetGroupSize(2) == 4);
 }

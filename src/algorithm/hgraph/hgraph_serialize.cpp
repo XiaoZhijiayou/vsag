@@ -1343,6 +1343,9 @@ HGraph::finish_deserialize() {
     if (use_elp_optimizer_) {
         elp_optimize();
     }
+    if (this->immutable_.load(std::memory_order_acquire)) {
+        freeze_duplicate_tracker();
+    }
     this->cal_memory_usage();
 }
 

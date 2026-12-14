@@ -30,6 +30,7 @@
 #include "datacell/flatten_interface.h"
 #include "datacell/hgraph_rabitq_fused_datacell.h"
 #include "datacell/rabitq_split_datacell.h"
+#include "datacell/sparse_duplicate_tracker.h"
 #include "datacell/sparse_graph_datacell.h"
 #include "dataset_impl.h"
 #include "impl/filter/filter_headers.h"
@@ -685,7 +686,22 @@ HGraph::SetImmutable() {
         this->rabitq_fused_searcher_->SetMutexArray(empty_mutex);
     }
     this->neighbors_mutex_ = empty_mutex;
+    // Some consumers mark an empty index immutable before loading the snapshot.
+    if (this->total_count_.load(std::memory_order_acquire) != 0) {
+        freeze_duplicate_tracker();
+    }
     this->immutable_.store(true, std::memory_order_release);
+}
+
+void
+HGraph::freeze_duplicate_tracker() {
+    if (this->bottom_graph_ != nullptr) {
+        auto tracker = std::dynamic_pointer_cast<SparseDuplicateTracker>(
+            this->bottom_graph_->GetDuplicateTracker());
+        if (tracker != nullptr) {
+            tracker->SetImmutable();
+        }
+    }
 }
 
 void
