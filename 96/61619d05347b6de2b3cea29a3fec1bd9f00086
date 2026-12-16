@@ -1,0 +1,59 @@
+docs/docs/en/src/resources/conse-sdk.md
+  s_3dbd909be11177::t_c0561fda2b7e5c 1,29-62
+docs/docs/zh/src/resources/conse-sdk.md
+  s_3dbd909be11177::t_1274b4d5ba5065 1,27,30-62
+include/vsag/conse_sdk.h
+  s_3dbd909be11177::t_78ed5a14da6b6c 26-27,31,62-89
+include/vsag/search_request.h
+  s_3dbd909be11177::t_1158637ed417b1 261-262
+src/algorithm/hgraph/hgraph_build.cpp
+  s_3dbd909be11177::t_177255727e6438 1230-1231
+src/algorithm/hgraph/hgraph_search.cpp
+  s_3dbd909be11177::t_f1ef0a3a24f021 915-917
+src/conse/CMakeLists.txt
+  s_3dbd909be11177::t_39ee152a3b8e98 20-28
+src/conse/conse_sdk.cpp
+  s_3dbd909be11177::t_cf9748c8dcc44f 20,27-30,58-69,71-74,76-113,118-230,249,254-266,271-282,284-288,309,328-330,332,336-372,390
+src/conse/tests/conse_sdk_test.cpp
+  s_3dbd909be11177::t_fc9ed6e31c4fd9 1-243
+src/datacell/flatten_datacell_factory_impl.h
+  s_3dbd909be11177::t_a4f2528f2c1260 133-136
+src/impl/inner_search_param.h
+  s_3dbd909be11177::t_cfa945ad3cde73 83
+src/impl/searcher/basic_searcher.cpp
+  s_3dbd909be11177::t_e4da4112599f4e 651-652,714,735,820,845,870
+src/index/index_impl.h
+  s_3dbd909be11177::t_019dbf0d821a7c 596,602-603
+src/inner_string_params.h
+  s_3dbd909be11177::t_d356cf25621148 103
+src/quantization/quantizer_parameter.cpp
+  s_3dbd909be11177::t_e8c170118794f8 72-74,114
+src/quantization/scalar_quantization/fp8_format.h
+  s_3dbd909be11177::t_ea85b82d49eb00 1-79
+src/quantization/scalar_quantization/half_precision_quantizer.cpp
+  s_3dbd909be11177::t_aa2a14e7fbc796 26,58,63,67,76,78,122-124
+src/quantization/scalar_quantization/half_precision_quantizer.h
+  s_3dbd909be11177::t_f08b2e7a223d7b 25-26,75-77
+src/quantization/scalar_quantization/half_precision_quantizer_parameter.h
+  s_3dbd909be11177::t_969b802ece38a2 19,46
+src/quantization/scalar_quantization/half_precision_traits.h
+  s_3dbd909be11177::t_5898b6f9fe6e13 26,30,35,51,55,60
+tests/test_external_rerank.cpp
+  s_3dbd909be11177::t_62152d36b5f9a9 23,89-94,102-241
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "9661619d05347b6de2b3cea29a3fec1bd9f00086",
+  "prompts": {},
+  "sessions": {
+    "s_3dbd909be11177": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27d3f-fae6-7dc1-a7a2-7c72e589bf24",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "明轲 <lzh533563@antgroup.com>"
+    }
+  }
+}
