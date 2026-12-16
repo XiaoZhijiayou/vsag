@@ -80,6 +80,7 @@ public:
 
     // use in search process with duplicate ids
     bool consider_duplicate{false};
+    bool reuse_duplicate_distance{false};
 
     // time record
     std::shared_ptr<Timer> time_cost{nullptr};

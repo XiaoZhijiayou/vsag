@@ -69,6 +69,9 @@ QuantizerParameter::GetQuantizerParameterByJson(const JsonType& json) {
     } else if (type_name == QUANTIZATION_TYPE_VALUE_SQ4_UNIFORM) {
         quantizer_param = std::make_shared<SQ4UniformQuantizerParameter>();
         quantizer_param->FromJson(json);
+    } else if (type_name == QUANTIZATION_TYPE_VALUE_FP8) {
+        quantizer_param = std::make_shared<FP8QuantizerParameter>();
+        quantizer_param->FromJson(json);
     } else if (type_name == QUANTIZATION_TYPE_VALUE_BF16) {
         quantizer_param = std::make_shared<BF16QuantizerParameter>();
         quantizer_param->FromJson(json);
@@ -108,6 +111,7 @@ QuantizerParameter::IsValidQuantizationType(const std::string& type_name) {
                                                                 QUANTIZATION_TYPE_VALUE_PQ,
                                                                 QUANTIZATION_TYPE_VALUE_SQ4,
                                                                 QUANTIZATION_TYPE_VALUE_SQ4_UNIFORM,
+                                                                QUANTIZATION_TYPE_VALUE_FP8,
                                                                 QUANTIZATION_TYPE_VALUE_BF16,
                                                                 QUANTIZATION_TYPE_VALUE_FP16,
                                                                 QUANTIZATION_TYPE_VALUE_RABITQ,

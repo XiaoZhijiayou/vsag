@@ -130,6 +130,10 @@ MakeFlattenDataCellInstance(const FlattenInterfaceParamPtr& param,
         return MakeFlattenDataCellInstanceWithTQ<SQ8UniformQuantizer<metric>, IOTmpl, metric>(
             param, common_param, is_transform_quantizer);
     }
+    if (actual_quantization == QUANTIZATION_TYPE_VALUE_FP8) {
+        return MakeFlattenDataCellInstanceWithTQ<FP8Quantizer<metric>, IOTmpl, metric>(
+            param, common_param, is_transform_quantizer);
+    }
     if (actual_quantization == QUANTIZATION_TYPE_VALUE_BF16) {
         return MakeFlattenDataCellInstanceWithTQ<BF16Quantizer<metric>, IOTmpl, metric>(
             param, common_param, is_transform_quantizer);

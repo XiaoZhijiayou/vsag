@@ -22,18 +22,8 @@
 namespace vsag {
 
 /**
- * @brief Half-precision quantizer template for FP16 and BF16 formats.
- *
- * This quantizer stores vectors in half-precision floating point format (2 bytes per dimension).
- * The code layout is: dim * 2 bytes, stored as uint16_t values representing half-precision floats.
- *
- * Supported formats:
- * - FP16Format: IEEE 754 half-precision (16-bit float)
- * - BF16Format: Brain floating point (16-bit with 8-bit exponent)
- *
- * For cosine metric, vectors are normalized before encoding.
- *
- * @tparam Format The half-precision format (FP16Format or BF16Format).
+ * @brief Dense floating-point quantizer with a format-specific encoded element width.
+ * @tparam Format FP16Format, BF16Format or FP8Format (CoNSE E4M3).
  * @tparam metric The distance metric type (L2SQR, IP, or COSINE).
  */
 template <typename Format, MetricType metric = MetricType::METRIC_TYPE_L2SQR>
@@ -81,6 +71,9 @@ public:
         return Format::TYPE_NAME;
     }
 };
+
+template <MetricType metric = MetricType::METRIC_TYPE_L2SQR>
+using FP8Quantizer = HalfPrecisionQuantizer<FP8Format, metric>;
 
 template <MetricType metric = MetricType::METRIC_TYPE_L2SQR>
 using FP16Quantizer = HalfPrecisionQuantizer<FP16Format, metric>;

@@ -23,15 +23,16 @@
 namespace vsag {
 
 struct FP16Format {
+    using Code = uint16_t;
     static constexpr const char* TYPE_NAME = "fp16";
 
     static uint16_t
-    FloatToHalf(float f) {
+    Encode(float f) {
         return generic::FloatToFP16(f);
     }
 
     static float
-    HalfToFloat(uint16_t h) {
+    Decode(uint16_t h) {
         return generic::FP16ToFloat(h);
     }
 
@@ -47,15 +48,16 @@ struct FP16Format {
 };
 
 struct BF16Format {
+    using Code = uint16_t;
     static constexpr const char* TYPE_NAME = "bf16";
 
     static uint16_t
-    FloatToHalf(float f) {
+    Encode(float f) {
         return generic::FloatToBF16(f);
     }
 
     static float
-    HalfToFloat(uint16_t h) {
+    Decode(uint16_t h) {
         return generic::BF16ToFloat(h);
     }
 

@@ -23,7 +23,7 @@ namespace vsag {
 template <typename Format, MetricType metric>
 HalfPrecisionQuantizer<Format, metric>::HalfPrecisionQuantizer(int dim, Allocator* allocator)
     : Quantizer<HalfPrecisionQuantizer<Format, metric>>(dim, allocator) {
-    this->code_size_ = dim * 2;
+    this->code_size_ = dim * sizeof(typename Format::Code);
     this->query_code_size_ = this->code_size_;
     this->metric_ = metric;
 }
@@ -55,16 +55,16 @@ HalfPrecisionQuantizer<Format, metric>::TrainImpl(const float* data, uint64_t co
 template <typename Format, MetricType metric>
 bool
 HalfPrecisionQuantizer<Format, metric>::EncodeOneImpl(const float* data, uint8_t* codes) const {
-    auto* codes_half = reinterpret_cast<uint16_t*>(codes);
+    auto* encoded = reinterpret_cast<typename Format::Code*>(codes);
     if constexpr (metric == MetricType::METRIC_TYPE_COSINE) {
         Vector<float> tmp(this->dim_, this->allocator_);
         Normalize(data, tmp.data(), this->dim_);
         for (uint64_t i = 0; i < this->dim_; ++i) {
-            codes_half[i] = Format::FloatToHalf(tmp[i]);
+            encoded[i] = Format::Encode(tmp[i]);
         }
     } else {
         for (uint64_t i = 0; i < this->dim_; ++i) {
-            codes_half[i] = Format::FloatToHalf(data[i]);
+            encoded[i] = Format::Encode(data[i]);
         }
     }
     return true;
@@ -73,9 +73,9 @@ HalfPrecisionQuantizer<Format, metric>::EncodeOneImpl(const float* data, uint8_t
 template <typename Format, MetricType metric>
 bool
 HalfPrecisionQuantizer<Format, metric>::DecodeOneImpl(const uint8_t* codes, float* data) {
-    const auto* codes_half = reinterpret_cast<const uint16_t*>(codes);
+    const auto* encoded = reinterpret_cast<const typename Format::Code*>(codes);
     for (uint64_t d = 0; d < this->dim_; d++) {
-        data[d] = Format::HalfToFloat(codes_half[d]);
+        data[d] = Format::Decode(encoded[d]);
     }
     return true;
 }
@@ -119,6 +119,9 @@ HalfPrecisionQuantizer<Format, metric>::ComputeDistImpl(
     dists[0] = this->ComputeImpl(computer.buf_, codes);
 }
 
+template class HalfPrecisionQuantizer<FP8Format, MetricType::METRIC_TYPE_L2SQR>;
+template class HalfPrecisionQuantizer<FP8Format, MetricType::METRIC_TYPE_IP>;
+template class HalfPrecisionQuantizer<FP8Format, MetricType::METRIC_TYPE_COSINE>;
 template class HalfPrecisionQuantizer<FP16Format, MetricType::METRIC_TYPE_L2SQR>;
 template class HalfPrecisionQuantizer<FP16Format, MetricType::METRIC_TYPE_IP>;
 template class HalfPrecisionQuantizer<FP16Format, MetricType::METRIC_TYPE_COSINE>;

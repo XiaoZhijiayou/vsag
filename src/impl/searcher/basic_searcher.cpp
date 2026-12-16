@@ -648,6 +648,8 @@ BasicSearcher::search_impl(const GraphInterfacePtr& graph,
             }
         }
     };
+    const bool score_duplicate_labels =
+        use_custom_distance and not inner_search_param.reuse_duplicate_distance;
     auto score_duplicates = [&](const auto& duplicate_ids, uint32_t duplicate_hops) {
         if (not use_custom_distance) {
             return;
@@ -709,7 +711,7 @@ BasicSearcher::search_impl(const GraphInterfacePtr& graph,
     // The entry point is marked visited before its neighbours are expanded, so its own duplicate
     // labels are never reached by the traversal loop. Expand them here whether the seed distance is
     // finite or not.
-    if (inner_search_param.consider_duplicate and not use_custom_distance and
+    if (inner_search_param.consider_duplicate and not score_duplicate_labels and
         is_result_distance_eligible<mode>(dist, inner_search_param)) {
         for (const auto duplicate_id : graph->GetDuplicateIds(ep)) {
             if (check_func(duplicate_id)) {
@@ -730,7 +732,7 @@ BasicSearcher::search_impl(const GraphInterfacePtr& graph,
     if (not top_candidates->Empty()) {
         lower_bound = top_candidates->Top().first;
     }
-    if (use_custom_distance and inner_search_param.consider_duplicate) {
+    if (score_duplicate_labels and inner_search_param.consider_duplicate) {
         const auto duplicate_ids = graph->GetDuplicateIds(ep);
         score_duplicates(duplicate_ids, hops);
     }
@@ -815,7 +817,7 @@ BasicSearcher::search_impl(const GraphInterfacePtr& graph,
             if (reasoning != nullptr) {
                 reasoning->RecordVisit(cur_id, dist, hops);  // [reasoning]
             }
-            if (use_custom_distance and inner_search_param.consider_duplicate) {
+            if (score_duplicate_labels and inner_search_param.consider_duplicate) {
                 const auto duplicate_ids = graph->GetDuplicateIds(cur_id);
                 score_duplicates(duplicate_ids, hops);
             }
@@ -840,7 +842,7 @@ BasicSearcher::search_impl(const GraphInterfacePtr& graph,
                     }
                 };
                 push_result(cur_id);
-                if (inner_search_param.consider_duplicate and not use_custom_distance) {
+                if (inner_search_param.consider_duplicate and not score_duplicate_labels) {
                     for (const auto duplicate_id : graph->GetDuplicateIds(cur_id)) {
                         push_result(duplicate_id);
                     }
@@ -865,7 +867,7 @@ BasicSearcher::search_impl(const GraphInterfacePtr& graph,
                 } else if (reasoning != nullptr) {
                     reasoning->RecordFilterReject(cur_id);  // [reasoning]
                 }
-                if (inner_search_param.consider_duplicate and not use_custom_distance) {
+                if (inner_search_param.consider_duplicate and not score_duplicate_labels) {
                     const auto duplicate_ids = graph->GetDuplicateIds(cur_id);
                     for (const auto& item : duplicate_ids) {
                         if (check_func(item)) {

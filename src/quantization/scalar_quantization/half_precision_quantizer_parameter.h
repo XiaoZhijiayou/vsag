@@ -16,6 +16,7 @@
 
 #include <memory>
 
+#include "fp8_format.h"
 #include "half_precision_traits.h"
 #include "inner_string_params.h"
 #include "quantization/quantizer_parameter.h"
@@ -42,6 +43,7 @@ public:
     }
 };
 
+using FP8QuantizerParameter = HalfPrecisionQuantizerParameter<FP8Format>;
 using FP16QuantizerParameter = HalfPrecisionQuantizerParameter<FP16Format>;
 using BF16QuantizerParameter = HalfPrecisionQuantizerParameter<BF16Format>;
 

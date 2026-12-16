@@ -23,10 +23,12 @@
 
 namespace vsag {
 
+enum class ConseCoarseFormat { Float16, BFloat16, Float8 };
+
 enum class ConseMetric { SquaredL2, InnerProduct };
 
 /**
- * @brief Process-scoped CoNSESDK session for a dense FP32 index.
+ * @brief One CoNSESDK session with FP32 rerank and optional low-precision traversal.
  *
  * Build and link the optional vsag_conse target. The SDK permits one init/shutdown
  * lifecycle per process. Close after all requests using the database have completed.
@@ -56,6 +58,34 @@ public:
     /// Append FP32 rows and return the first committed ID of this batch.
     uint64_t
     Upload(const float* vectors, uint64_t rows);
+
+    /// Create or open a separate traversal database in the same SDK lifecycle.
+    void
+    CreateCoarseDatabase(const std::string& name, uint32_t dimension, ConseCoarseFormat format);
+
+    void
+    OpenCoarseDatabase(const std::string& name, ConseCoarseFormat format);
+
+    /// Limit in encoded bytes. UploadCoarse accepts FP32 input and returns the first disk ID.
+    uint64_t
+    CoarseUploadLimit() const;
+
+    uint64_t
+    UploadCoarse(const float* vectors, uint64_t rows);
+
+    void
+    DeleteCoarseDatabase();
+
+    /// Attach synchronous traversal and FP32 rerank to one HGraph KNN query.
+    /// The two ID maps refer to independent SDK databases. Use one request per worker/query.
+    void
+    ConfigureFullPushdown(SearchRequest& request,
+                          std::shared_ptr<const IdMap> coarse_ids,
+                          std::shared_ptr<const IdMap> precise_ids,
+                          ConseMetric metric,
+                          int64_t candidates,
+                          uint64_t rerank_batch_size = 16000,
+                          int* statistics_query_id = nullptr) const;
 
     /// Write lower-is-better distances for one query and up to 16000 IDs.
     void

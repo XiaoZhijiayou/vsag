@@ -912,6 +912,9 @@ HGraph::SearchWithRequest(const SearchRequest& request) const {
         base_search_param.topk = std::max(base_search_param.topk, LOOK_AT_K);
     }
     base_search_param.consider_duplicate = this->support_duplicate_;
+    // A paired vector scorer mirrors native traversal. Only the final scorer needs
+    // to see each duplicate label. Standalone custom scorers can be label-dependent.
+    base_search_param.reuse_duplicate_distance = use_custom_distance && external_rerank;
     base_search_param.enable_reorder =
         !use_custom_distance && !external_rerank && params.enable_reorder;
     base_search_param.enable_rabitq_one_bit_search =

@@ -593,13 +593,14 @@ public:
                 effective_request.mode_ != SearchMode::KNN_SEARCH || effective_request.topk_ <= 0 ||
                 effective_request.rerank_.candidate_count < effective_request.topk_ ||
                 effective_request.rerank_.batch_size == 0 ||
-                effective_request.distance_batch_func_ ||
+                (effective_request.distance_batch_func_ && type != IndexType::HGRAPH) ||
                 effective_request.enable_iterator_search_ ||
                 !effective_request.expected_labels_.empty()) {
                 return tl::unexpected(
                     Error(ErrorType::INVALID_ARGUMENT,
                           "external rerank requires single-query KNN, candidate_count >= topk, "
-                          "a positive batch size, and no traversal scorer, iterator or reasoning"));
+                          "a positive batch size and no iterator or reasoning; only HGraph "
+                          "supports simultaneous traversal scoring"));
             }
         }
 

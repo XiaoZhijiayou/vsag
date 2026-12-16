@@ -258,6 +258,8 @@ public:
     ExprPtr expression_{nullptr};
 
     /// Optional external final scorer. Supported by HGraph and Pyramid.
+    /// Only HGraph allows both callbacks. Traversal then uses distance_batch_func_
+    /// (duplicates share their representative's score) and rerank_ scores final labels.
     SearchRerank rerank_{};
 };
 
